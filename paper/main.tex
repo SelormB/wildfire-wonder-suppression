@@ -1,0 +1,149 @@
+\documentclass[12pt]{article}
+\usepackage{mathptmx}
+\usepackage{setspace}\onehalfspacing
+\usepackage{etoolbox}\AtBeginEnvironment{table}{\singlespacing}\AtBeginEnvironment{figure}{\singlespacing}
+\usepackage[T1]{fontenc}\usepackage{listings}
+\usepackage{enumitem}\setlist{itemsep=1pt,topsep=2pt,parsep=0pt}
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,columns=fullflexible,frame=single,showstringspaces=false}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx,booktabs}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\captionsetup{font={small,singlespacing},labelfont=bf}
+\setlength{\parskip}{3pt}\setlength{\emergencystretch}{2em}
+\renewcommand{\topfraction}{0.9}\renewcommand{\textfraction}{0.08}\renewcommand{\floatpagefraction}{0.75}
+
+\title{Recovering Suppressed CDC WONDER Death Counts in Exposure--Response Analysis:\\
+An EM Algorithm with Annual-Total Constraints, Evaluated on a Real Design\\
+and Applied to Wildfire Smoke in Colorado and Utah}
+\author{Selorm Buaka\\[2pt]
+\small Applied Statistics and Research Methods, University of Northern Colorado\\
+\small ORCID 0009-0005-3991-4859}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+CDC WONDER hides county death counts between 1 and 9. In county-month analyses of environmental exposures this can remove half the data, and the usual responses, dropping the hidden cells or setting them to a constant, are not neutral. We fit a Poisson fixed-effects model by EM in which each hidden month is constrained to 1--9 and the hidden months of a county-year must add up to the published annual total when it is shown. Given the current mean, the hidden counts are truncated Poisson variables conditioned on their sum, so expectations and exact draws come from short convolutions. Inference uses multiple imputation that carries both count and exposure uncertainty. In a simulation built on the real design (93 Colorado and Utah counties, 240 months, 46.6\% of county-months hidden) with a true smoke effect of 2\% per \textmu g/m\textsuperscript{3} in the same month and 3\% in total, dropping hidden months biased the total effect by $-6\%$ and setting them to 5 by $-9\%$, with 95\% coverage of 0.88 and 0.86; the EM was unbiased ($+0.4\%$) with coverage 0.93. With no true effect, no method invented one. We then estimated wildfire smoke and monthly respiratory deaths (2006--2025) using a satellite- and monitor-based smoke estimate. A buffered cross-validation showed that the satellite plume map did not improve on monitor interpolation for counties far from monitors. After temperature adjustment, smoke was not associated with respiratory deaths (rate ratio 1.0024 per \textmu g/m\textsuperscript{3}, 95\% CI 0.9963 to 1.0085); the interval rules out effects as large as 0.9\% per \textmu g/m\textsuperscript{3} at monthly county resolution.
+\end{abstract}
+
+\section{Introduction}
+CDC WONDER is the main public source of US death counts by county and month. To protect confidentiality it suppresses any count between 1 and 9. \citet{tiwari2014} showed that maps built from suppressed data have predictable geographic biases and proposed substituting regionally based estimates; \citet{quick2019} compared substitution with Bayesian and spatial Bayesian models for highly censored WONDER data. Both focus on estimating rates. Exposure--response studies face a different version of the problem. When the outcome is a county-month count, rural counties and quiet months are exactly the cells that disappear, and an exposure that varies by place and season is then estimated from a selected subset. In Rubin's terms the hidden counts are missing not at random, because whether a count is hidden depends on the count itself \citep{rubin1976,littlerubin2019}; but the mechanism is known exactly, which makes it tractable.
+
+WONDER also publishes some information that helps: the annual total for a county-year is shown when it is 10 or more, even if some of its months are hidden, which pins down the sum of the hidden months. This paper uses that constraint and asks four questions:
+\begin{enumerate}
+\item[RQ1.] How large is the bias in an exposure--response coefficient when hidden county-months are dropped or replaced by a constant, on a realistic design?
+\item[RQ2.] Does an EM algorithm that treats hidden counts as constrained latent data remove that bias and give honest intervals, and do the annual totals add information?
+\item[RQ3.] For counties without monitors, does a satellite smoke-plume map improve on interpolating nearby monitors?
+\item[RQ4.] Is monthly wildfire smoke associated with respiratory deaths in Colorado and Utah counties, 2006--2025?
+\end{enumerate}
+Wildfire smoke is a growing share of fine-particle exposure in the western United States \citep{burke2021} and has been linked to respiratory outcomes, mostly over days rather than months \citep{reid2016}. We use it as the application because it varies sharply by place and year and because the counties most affected are often rural, where suppression is heaviest.
+
+\section{Data}
+\textbf{Deaths.} Respiratory deaths (underlying cause ICD-10 J00--J98) by county of residence, for the 93 counties of Colorado (64) and Utah (29), from CDC WONDER: Underlying Cause of Death 2006--2020 and Provisional Mortality 2021--2025, by month and by year, with zero and suppressed rows shown. The panel has 22,320 county-months, of which 10,321 (46.2\%) are hidden. Of the 1,860 county-years, 877 have a published annual total that fixes the sum of their hidden months, 739 have a suppressed annual total (between 1 and 9), and 244 have nothing hidden.
+
+\textbf{Smoke.} Daily PM\textsubscript{2.5} from EPA AQS monitors in Colorado, Utah and a surrounding buffer (regulatory and non-regulatory instruments), and daily NOAA Hazard Mapping System (HMS) smoke polygons, drawn by satellite analysts \citep{brey2018}, classed as none, light, medium or heavy. \textbf{Temperature.} County monthly mean temperature from NOAA's nClimDiv data set \citep{vose2014}. \textbf{Population.} WONDER annual populations, divided by 12 for the monthly offset.
+
+\section{Methods}
+\subsection{Smoke exposure}
+\emph{Separating smoke from ordinary PM\textsubscript{2.5}.} At each monitor-day, the log PM\textsubscript{2.5} minus the site's smoke-free background for that calendar month is modelled as a two-component normal mixture, with the probability of surface smoke depending on the HMS class overhead. EM gives each monitor-day a posterior probability of surface smoke, and smoke PM\textsubscript{2.5} is that probability times the excess over background \citep{dempster1977}. The fit used 947,895 monitor-days and converged in 1,405 iterations. Smoke multiplied PM\textsubscript{2.5} by 1.35 under light, 2.19 under medium and 4.18 under heavy plumes.
+
+\emph{County estimates.} For each county's population centre and day, smoke is the same-day mean over monitors in the same HMS class, corrected by a kernel-weighted average of nearby monitors' deviations (bandwidth $h$, a penalty $\lambda$ for differing plume class, and a shrinkage constant $\varepsilon$), with settings chosen by leave-one-monitor-out cross-validation on monitor-month means, in the spirit of \citet{childs2022}. An ensemble of 500 members (bootstrap reweighting of monitors and draws of each monitor-day's smoke state) carries exposure uncertainty forward; it ran on a GPU in JAX \citep{bradbury2018}.
+
+\emph{Buffered cross-validation.} Ordinary leave-one-out cross-validation favours monitor interpolation, because a held-out monitor usually has a neighbour nearby and rural counties do not. We therefore held out each of the 106 Colorado and Utah monitors together with every monitor within $R=0$, 25, 50, 100 or 200\,km, and compared the plume-plus-monitor model at its chosen settings, the same model at its best setting for each $R$ (optimistic), the plume class alone, and inverse-distance weighting of monitors.
+
+\subsection{Health model with hidden counts}
+For county $c$ and month $m$,
+\begin{align*}
+Y_{cm}&\sim\text{Poisson}(\mu_{cm}),\\
+\log\mu_{cm}&=\log(\text{pop}_{cm})+\alpha_c+\gamma_{s(c),\text{month}(m)}+\tau_{\text{year}(m)}\\
+&\quad+\beta_0\,x_{cm}+\beta_1\,x_{c,m-1}+f(T_{cm})+\eta\,T_{c,m-1},
+\end{align*}
+with county, state-by-calendar-month and year fixed effects, county-month mean smoke $x$ in the same and previous month, and temperature $T$ as a four-knot restricted cubic spline \citep{harrell2015} plus its lag. Smoke effects are read within county, against the same calendar month in other years, after statewide year effects; smoke timing is driven by distant fires and wind. The quantity reported is the two-month total, $\exp(\beta_0+\beta_1)$ per \textmu g/m\textsuperscript{3}.
+
+\textbf{EM.} A hidden month is known to lie in $\{1,\dots,9\}$; within a county-year, the hidden months' sum must lie in $[\ell,u]$, which is a single value when the annual total is shown and otherwise follows from a suppressed total. Given $\mu$, the hidden months are independent Poisson variables truncated to 1--9 and conditioned on their sum, so their conditional expectations follow from prefix and suffix convolutions over at most 12 months and 108 deaths. The E-step replaces each hidden count by this expectation; the M-step refits the Poisson model. A second version ignores the annual totals (each hidden month only in 1--9).
+
+\textbf{Inference.} Multiple imputation with $M=50$ \citep{rubin1987}. Each imputation takes one exposure-ensemble member, refits the EM, draws $\beta$ from its approximate sampling distribution, draws the hidden counts exactly from their conditional distribution, and refits; standard errors are cluster-robust by county \citep{cameron2015}, and Rubin's rules combine the imputations. Comparators: dropping hidden county-months, and setting them to 5.
+
+\subsection{Simulation}
+Following the ADEMP structure \citep{morris2019}: the design is the real one (93 counties, 240 months, populations and the point exposure), with fixed effects taken from the EM fit to the real deaths. Deaths are drawn from the Poisson model with smoke effects null (0, 0) or present (0.02 same month, 0.01 previous month, on the log scale per \textmu g/m\textsuperscript{3}, so 2\% and 3\% in total), and monthly and annual counts of 1--9 are hidden exactly as WONDER does. Each of 200 replicates per scenario is analysed by full data (oracle), the EM with and without annual totals ($M=10$), dropping hidden months, and setting them to 5. We report bias, root mean squared error and 95\% interval coverage. The simulation used the model without temperature.
+
+\section{Results}
+\subsection{Bias from suppression (RQ1, RQ2)}
+In the simulation 46.6\% of county-months were hidden, as in the real data. With a true effect, dropping hidden months biased the same-month effect by $-6.7\%$ and the two-month total by $-6.1\%$ of their true values; setting them to 5 biased them by $-10.7\%$ and $-9.2\%$ (Figure~\ref{fig:sim}). Coverage of 95\% intervals fell to 0.88 (dropping) and 0.86 (set to 5) for the total. The EM was unbiased ($+0.3\%$ and $+0.4\%$) with coverage 0.95 and 0.93, essentially matching the full-data analysis (coverage 0.945); its root mean squared error (0.281, $\times100$) was close to the oracle's (0.263) and below dropping (0.338) and set-to-5 (0.386). With no true effect, all methods were essentially unbiased. Using the annual totals made almost no difference (total-effect bias $+0.011$ against $+0.011$, coverage 0.930 against 0.935), even though they fix the hidden sum in 877 county-years: with fixed effects absorbing county and season, the 1--9 bound already carries most of the information.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{figures/fig3_simulation.pdf}
+\caption{Simulation on the real design, true effect present (200 replicates). (a) Bias as a percentage of the true effect, same month (light) and two-month total (dark). (b) Coverage of 95\% intervals; dashed line at 0.95.}\label{fig:sim}
+\end{figure}
+
+\subsection{Smoke exposure (RQ3)}
+Smoke was highest in 2021, 2020 and 2018 (Figure~\ref{fig:years}); across 679,365 county-days, 537 had smoke PM\textsubscript{2.5} of 35\,\textmu g/m\textsuperscript{3} or more. Monthly county means were low (mean 0.69, 95th percentile 2.99, maximum 23.6\,\textmu g/m\textsuperscript{3}).
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{figures/fig1_smoke_years.pdf}
+\caption{Estimated smoke PM\textsubscript{2.5} by year and state: (a) mean over county-days, (b) county-days with 35\,\textmu g/m\textsuperscript{3} or more per 1,000.}\label{fig:years}
+\end{figure}
+
+The satellite plume map did not help where it was meant to (Figure~\ref{fig:cv}). With every monitor available ($R=0$), the plume-plus-monitor model and inverse-distance weighting were similar (monthly RMSE 0.738 and 0.750). As nearby monitors were removed, the model at its chosen settings fell behind inverse distance (1.119 against 0.968 at 50\,km), because its narrow kernel finds no monitors and it falls back on the plume class alone, which was the worst predictor throughout (1.136 to 1.208). The same model at its best setting for each $R$ beat inverse distance by 5 to 8\% at 50 to 200\,km, but that setting was chosen on the test data. HMS plumes say that smoke is overhead, not how much reaches the ground.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.75\textwidth]{figures/fig2_cv_buffer.pdf}
+\caption{Buffered cross-validation: monthly RMSE for held-out Colorado and Utah monitors when every monitor within $R$\,km is also removed.}\label{fig:cv}
+\end{figure}
+
+\subsection{Smoke and respiratory deaths (RQ4)}
+With temperature adjustment, the main analysis (EM with 50 imputations over the exposure ensemble) gave a rate ratio of 1.0024 per \textmu g/m\textsuperscript{3} for the two-month total (95\% CI 0.9963 to 1.0085, $p=0.45$; Table~\ref{tab:health}, Figure~\ref{fig:health}). Without temperature it was 1.0011 (0.9950 to 1.0072). All methods agreed: no association, with intervals that exclude effects larger than about 0.9\% per \textmu g/m\textsuperscript{3}. Missing counts contributed a fraction of missing information of 0.125 to the same-month estimate, rising to 0.131 when exposure uncertainty was added.
+
+\begin{table}[htbp]\centering\small
+\caption{Rate ratio for respiratory deaths per 1\,\textmu g/m\textsuperscript{3} of smoke PM\textsubscript{2.5}, two-month total (95\% CI).}\label{tab:health}
+\begin{tabular}{lcc}\toprule
+Method & No temperature & Temperature-adjusted\\\midrule
+Drop hidden months & 0.9997 (0.9946--1.0048) & 1.0016 (0.9965--1.0066)\\
+Hidden set to 5 & 1.0013 (0.9956--1.0070) & 1.0023 (0.9966--1.0080)\\
+EM, months only & 1.0007 (0.9957--1.0058) & 1.0019 (0.9969--1.0069)\\
+EM, annual totals & 1.0005 (0.9953--1.0058) & 1.0016 (0.9964--1.0068)\\
+EM + MI, point exposure & 1.0007 (0.9948--1.0067) & 1.0016 (0.9956--1.0076)\\
+\textbf{EM + MI, ensemble exposure (main)} & 1.0011 (0.9950--1.0072) & \textbf{1.0024 (0.9963--1.0085)}\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.95\textwidth]{figures/fig4_health.pdf}
+\caption{Percentage change in respiratory deaths per 1\,\textmu g/m\textsuperscript{3} of smoke PM\textsubscript{2.5} (two-month total, 95\% CI), by method, with and without temperature adjustment.}\label{fig:health}
+\end{figure}
+
+\section{Conclusion and Limitations}
+Suppression in WONDER is not a nuisance to be dropped. On a realistic design, the two common shortcuts shrank a true exposure effect by 6 to 11\% and gave intervals that missed the truth too often; an EM that treats hidden counts as what they are, integers from 1 to 9 constrained by published totals, removed the bias and restored coverage at little cost in precision. The approach needs only the WONDER tables themselves and a Poisson regression, so it can be used wherever county-month death counts are modelled against an exposure. Applied to wildfire smoke in Colorado and Utah, it found no association with monthly respiratory deaths after temperature adjustment, and the satellite plume map added nothing over monitor interpolation in counties far from monitors.
+
+\textbf{Limitations.} First, the method is not new in kind: substitution and Bayesian approaches to WONDER suppression exist \citep{tiwari2014,quick2019}; our additions are the annual-total constraint, which turned out to add little here, and the evaluation on an exposure--response coefficient with combined count and exposure uncertainty. Second, the simulation used the model without temperature and a single effect size; larger effects would produce larger absolute bias. Third, the null health result is at monthly county resolution, where short smoke episodes are averaged away and exposure is low (mean 0.69\,\textmu g/m\textsuperscript{3}); it does not contradict daily studies of acute effects. Fourth, county-level analysis is ecological, and population-weighted centres may misplace exposure in large rural counties. Fifth, provisional 2021--2025 data may still be revised. Sixth, the exposure model's chosen kernel was too narrow for monitor-sparse counties; a distance-adaptive bandwidth chosen with buffered cross-validation would be better. Seventh, residual confounding by season within year, or by ozone, remains possible.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{0pt}\singlespacing
+\bibitem[Bradbury et~al.(2018)]{bradbury2018} Bradbury, J., Frostig, R., Hawkins, P., Johnson, M. J., Leary, C., Maclaurin, D., Necula, G., Paszke, A., VanderPlas, J., Wanderman-Milne, S., and Zhang, Q. (2018). JAX: composable transformations of Python+NumPy programs. Software, \url{https://github.com/jax-ml/jax}.
+\bibitem[Brey et~al.(2018)]{brey2018} Brey, S. J., Ruminski, M., Atwood, S. A., and Fischer, E. V. (2018). Connecting smoke plumes to sources using Hazard Mapping System (HMS) smoke and fire location data over North America. \emph{Atmospheric Chemistry and Physics}, 18(3), 1745--1761.
+\bibitem[Burke et~al.(2021)]{burke2021} Burke, M., Driscoll, A., Heft-Neal, S., Xue, J., Burney, J., and Wara, M. (2021). The changing risk and burden of wildfire in the United States. \emph{Proceedings of the National Academy of Sciences}, 118(2), e2011048118.
+\bibitem[Cameron and Miller(2015)]{cameron2015} Cameron, A. C., and Miller, D. L. (2015). A practitioner's guide to cluster-robust inference. \emph{Journal of Human Resources}, 50(2), 317--372.
+\bibitem[Childs et~al.(2022)]{childs2022} Childs, M. L., Li, J., Wen, J., Heft-Neal, S., Driscoll, A., Wang, S., Gould, C. F., Qiu, M., Burney, J., and Burke, M. (2022). Daily local-level estimates of ambient wildfire smoke PM\textsubscript{2.5} for the contiguous US. \emph{Environmental Science \& Technology}, 56(19), 13607--13621.
+\bibitem[Dempster et~al.(1977)]{dempster1977} Dempster, A. P., Laird, N. M., and Rubin, D. B. (1977). Maximum likelihood from incomplete data via the EM algorithm. \emph{Journal of the Royal Statistical Society, Series B}, 39(1), 1--38.
+\bibitem[Harrell(2015)]{harrell2015} Harrell, F. E. (2015). \emph{Regression Modeling Strategies} (2nd ed.). Springer.
+\bibitem[Little and Rubin(2019)]{littlerubin2019} Little, R. J. A., and Rubin, D. B. (2019). \emph{Statistical Analysis with Missing Data} (3rd ed.). Wiley.
+\bibitem[Morris et~al.(2019)]{morris2019} Morris, T. P., White, I. R., and Crowther, M. J. (2019). Using simulation studies to evaluate statistical methods. \emph{Statistics in Medicine}, 38(11), 2074--2102.
+\bibitem[Quick(2019)]{quick2019} Quick, H. (2019). Estimating county-level mortality rates using highly censored data from CDC WONDER. \emph{Preventing Chronic Disease}, 16, 180441.
+\bibitem[Reid et~al.(2016)]{reid2016} Reid, C. E., Brauer, M., Johnston, F. H., Jerrett, M., Balmes, J. R., and Elliott, C. T. (2016). Critical review of health impacts of wildfire smoke exposure. \emph{Environmental Health Perspectives}, 124(9), 1334--1343.
+\bibitem[Rubin(1976)]{rubin1976} Rubin, D. B. (1976). Inference and missing data. \emph{Biometrika}, 63(3), 581--592.
+\bibitem[Rubin(1987)]{rubin1987} Rubin, D. B. (1987). \emph{Multiple Imputation for Nonresponse in Surveys}. Wiley.
+\bibitem[Tiwari et~al.(2014)]{tiwari2014} Tiwari, C., Beyer, K., and Rushton, G. (2014). The impact of data suppression on local mortality rates: the case of CDC WONDER. \emph{American Journal of Public Health}, 104(8), 1386--1388.
+\bibitem[Vose et~al.(2014)]{vose2014} Vose, R. S., Applequist, S., Squires, M., Durre, I., Menne, M. J., Williams, C. N., Fenimore, C., Gleason, K., and Arndt, D. (2014). Improved historical temperature and precipitation time series for U.S. climate divisions. \emph{Journal of Applied Meteorology and Climatology}, 53(5), 1232--1251.
+\end{thebibliography}
+
+\clearpage
+\section*{Appendix A: Data and code availability}
+All inputs are public: CDC WONDER (Underlying Cause of Death 1999--2020; Provisional Mortality 2018 onward), EPA AQS pre-generated daily PM\textsubscript{2.5} files, NOAA HMS smoke polygons, NOAA nClimDiv county temperatures, and Census 2020 county population centres. Code, result tables, figures and logs are at\\ \url{https://github.com/SelormB/wildfire-wonder-suppression}. Computation ran on CU Boulder Alpine (RMACC): CPU nodes for data, EM and simulation, and an A100 slice for the exposure ensemble. Seed 100. No count of 9 or fewer is written anywhere, as WONDER's data use terms require.
+
+\section*{Appendix B: Core code (E-step for hidden counts)}
+\lstinputlisting[language=Python,linerange={16-95}]{code/health_core.py}
+
+\end{document}

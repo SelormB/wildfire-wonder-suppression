@@ -1,0 +1,28 @@
+county-days 679,365, counties 93, years 2006-2025; highest-mean years 2021, 2020, 2018; county-days >= 35: 537
+CV R=0 km monthly RMSE: fixed 0.738, best 0.738, plume only 1.136, IDW 0.750
+CV R=25 km monthly RMSE: fixed 0.929, best 0.879, plume only 1.149, IDW 0.893
+CV R=50 km monthly RMSE: fixed 1.119, best 0.922, plume only 1.163, IDW 0.968
+CV R=100 km monthly RMSE: fixed 1.185, best 1.028, plume only 1.185, IDW 1.118
+CV R=200 km monthly RMSE: fixed 1.208, best 1.194, plume only 1.208, IDW 1.271
+sim null full data (oracle): total bias x100 -0.013, RMSE x100 0.288, coverage 0.935, SE/SD 0.98; same bias x100 -0.014, coverage 0.905
+sim null drop hidden: total bias x100 +0.054, RMSE x100 0.310, coverage 0.920, SE/SD 0.95; same bias x100 +0.012, coverage 0.885
+sim null hidden = 5: total bias x100 +0.096, RMSE x100 0.309, coverage 0.935, SE/SD 1.03; same bias x100 +0.006, coverage 0.945
+sim null EM, months only: total bias x100 -0.006, RMSE x100 0.304, coverage 0.940, SE/SD 1.00; same bias x100 -0.011, coverage 0.910
+sim null EM, annual totals: total bias x100 -0.003, RMSE x100 0.308, coverage 0.935, SE/SD 0.98; same bias x100 -0.008, coverage 0.915
+sim effect full data (oracle): total bias x100 +0.003, RMSE x100 0.263, coverage 0.945, SE/SD 1.01; same bias x100 +0.005, coverage 0.935
+sim effect drop hidden: total bias x100 -0.184, RMSE x100 0.338, coverage 0.880, SE/SD 1.03; same bias x100 -0.134, coverage 0.875
+sim effect hidden = 5: total bias x100 -0.275, RMSE x100 0.386, coverage 0.860, SE/SD 1.11; same bias x100 -0.214, coverage 0.895
+sim effect EM, months only: total bias x100 +0.011, RMSE x100 0.285, coverage 0.935, SE/SD 1.00; same bias x100 +0.007, coverage 0.955
+sim effect EM, annual totals: total bias x100 +0.011, RMSE x100 0.281, coverage 0.930, SE/SD 1.01; same bias x100 +0.006, coverage 0.950
+health [no temperature] EM, annual totals (point exposure, naive SE): total RR 1.0005 (0.9953-1.0058), p 0.839; same RR 1.0002 (0.9954-1.0050)
+health [no temperature] EM, months only (naive SE): total RR 1.0007 (0.9957-1.0058), p 0.772; same RR 1.0006 (0.9959-1.0053)
+health [no temperature] drop hidden months: total RR 0.9997 (0.9946-1.0048), p 0.906; same RR 0.9990 (0.9938-1.0042)
+health [no temperature] hidden = 5: total RR 1.0013 (0.9956-1.0070), p 0.661; same RR 1.0013 (0.9962-1.0065)
+health [no temperature] EM + MI (M=50), point exposure: total RR 1.0007 (0.9948-1.0067), p 0.820; same RR 1.0004 (0.9950-1.0058)
+health [no temperature] EM + MI (M=50), ensemble exposure [MAIN]: total RR 1.0011 (0.9950-1.0072), p 0.731; same RR 1.0006 (0.9952-1.0060)
+health [temperature-adjusted] EM, annual totals (point exposure, naive SE): total RR 1.0016 (0.9964-1.0068), p 0.550; same RR 1.0010 (0.9963-1.0057)
+health [temperature-adjusted] EM, months only (naive SE): total RR 1.0019 (0.9969-1.0069), p 0.462; same RR 1.0015 (0.9969-1.0060)
+health [temperature-adjusted] drop hidden months: total RR 1.0016 (0.9965-1.0066), p 0.540; same RR 1.0006 (0.9955-1.0056)
+health [temperature-adjusted] hidden = 5: total RR 1.0023 (0.9966-1.0080), p 0.431; same RR 1.0021 (0.9970-1.0073)
+health [temperature-adjusted] EM + MI (M=50), point exposure: total RR 1.0016 (0.9956-1.0076), p 0.612; same RR 1.0009 (0.9957-1.0061)
+health [temperature-adjusted] EM + MI (M=50), ensemble exposure [MAIN]: total RR 1.0024 (0.9963-1.0085), p 0.448; same RR 1.0014 (0.9961-1.0067)

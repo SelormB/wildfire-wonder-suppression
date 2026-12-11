@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Recovering Suppressed CDC WONDER Death Counts in Exposure-Response Analysis: An EM Algorithm with Annual-Total Constraints, Evaluated on a Real Design and Applied to Wildfire Smoke in Colorado and Utah"
+authors:
+  - family-names: Buaka
+    given-names: Selorm
+    affiliation: "Applied Statistics and Research Methods, University of Northern Colorado"
+    orcid: "https://orcid.org/0009-0005-3991-4859"
+date-released: 2026-12-11
+url: "https://github.com/SelormB/wildfire-wonder-suppression"
+repository-code: "https://github.com/SelormB/wildfire-wonder-suppression"
+keywords:
+  - CDC WONDER
+  - data suppression
+  - EM algorithm
+  - multiple imputation
+  - wildfire smoke

@@ -1,0 +1,14 @@
+200 replicates per scenario; hidden share of county-months 46.6%
+log-scale smoke coefficients; bias and RMSE x100; 'mean SE / SD' near 1 means honest standard errors
+
+scenario             method  same: bias x100  same: RMSE x100  same: coverage  same: mean SE / SD  total: bias x100  total: RMSE x100  total: coverage  total: mean SE / SD
+    null full data (oracle)           -0.014            0.250           0.905               0.913            -0.013             0.288            0.935                0.982
+    null        drop hidden            0.012            0.251           0.885               0.926             0.054             0.310            0.920                0.953
+    null         hidden = 5            0.006            0.250           0.945               0.967             0.096             0.309            0.935                1.028
+    null  EM, annual totals           -0.008            0.261           0.915               0.933            -0.003             0.308            0.935                0.975
+    null    EM, months only           -0.011            0.257           0.910               0.952            -0.006             0.304            0.940                0.997
+  effect full data (oracle)            0.005            0.207           0.935               1.028             0.003             0.263            0.945                1.014
+  effect        drop hidden           -0.134            0.256           0.875               1.040            -0.184             0.338            0.880                1.030
+  effect         hidden = 5           -0.214            0.292           0.895               1.194            -0.275             0.386            0.860                1.114
+  effect  EM, annual totals            0.006            0.208           0.950               1.087             0.011             0.281            0.930                1.009
+  effect    EM, months only            0.007            0.207           0.955               1.099             0.011             0.285            0.935                1.000

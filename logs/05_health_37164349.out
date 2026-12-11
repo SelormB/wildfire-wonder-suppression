@@ -1,0 +1,60 @@
+using python: /projects/sbuaka@xsede.org/software/conda/envs/shadow/bin/python
+data/raw/wonder/wonder_county_month_final_2006_2020.txt
+data/raw/wonder/wonder_county_month_prov_2021_2025.txt
+data/raw/wonder/wonder_county_year_final_2006_2020.txt
+data/raw/wonder/wonder_county_year_prov_2021_2025.txt
+08:42:21 Panel: 22,320 county-months, 93 counties, 2006-2025
+08:42:21 hidden (suppressed) county-months: 10,321 (46.2%); missing: 0
+08:42:21 county-years by what the annual total tells us about the hidden months:
+08:42:21   exact sum                                  877
+08:42:21   total 1-9                                  739
+08:42:21   nothing hidden                             244
+08:42:21 county-month smoke PM2.5: mean 0.69, 95th pct 2.99, max 23.61 ug/m3
+08:42:24 EM (annual totals): 11 iterations, 3s
+08:42:40 multiple imputation, point exposure (count uncertainty only)
+08:42:43   counts: imputation 10/50
+08:42:45   counts: imputation 20/50
+08:42:47   counts: imputation 30/50
+08:42:50   counts: imputation 40/50
+08:42:52   counts: imputation 50/50
+08:42:52 multiple imputation, ensemble exposure (count + exposure uncertainty)
+08:43:10   counts+exposure: imputation 10/50
+08:43:28   counts+exposure: imputation 20/50
+08:43:45   counts+exposure: imputation 30/50
+08:44:02   counts+exposure: imputation 40/50
+08:44:20   counts+exposure: imputation 50/50
+Panel: 22,320 county-months, 93 counties, 2006-2025
+hidden (suppressed) county-months: 10,321 (46.2%); missing: 0
+county-years by what the annual total tells us about the hidden months:
+  exact sum                                  877
+  total 1-9                                  739
+  nothing hidden                             244
+county-month smoke PM2.5: mean 0.69, 95th pct 2.99, max 23.61 ug/m3
+
+Rate ratio per 1 ug/m3 of monthly mean smoke PM2.5 (95% CI)
+                                      method  same month RR  same month lo  same month hi  previous month RR  total RR  total lo  total hi  total p
+EM, annual totals (point exposure, naive SE)         1.0002         0.9954         1.0050             1.0003    1.0005    0.9953    1.0058   0.8390
+                  EM, months only (naive SE)         1.0006         0.9959         1.0053             1.0002    1.0007    0.9957    1.0058   0.7718
+                          drop hidden months         0.9990         0.9938         1.0042             1.0007    0.9997    0.9946    1.0048   0.9063
+                                  hidden = 5         1.0013         0.9962         1.0065             1.0000    1.0013    0.9956    1.0070   0.6610
+              EM + MI (M=50), point exposure         1.0004         0.9950         1.0058             1.0003    1.0007    0.9948    1.0067   0.8196
+    EM + MI (M=50), ensemble exposure [MAIN]         1.0006         0.9952         1.0060             1.0005    1.0011    0.9950    1.0072   0.7314
+
+fraction of missing information, same-month effect: counts only 0.125; counts + exposure 0.131
+Not yet adjusted for temperature; county, state x calendar month and year effects only.
+08:50:59 null: 200 replicates in 393s
+08:57:35 effect: 200 replicates in 396s
+200 replicates per scenario; hidden share of county-months 46.6%
+log-scale smoke coefficients; bias and RMSE x100; 'mean SE / SD' near 1 means honest standard errors
+
+scenario             method  same: bias x100  same: RMSE x100  same: coverage  same: mean SE / SD  total: bias x100  total: RMSE x100  total: coverage  total: mean SE / SD
+    null full data (oracle)           -0.014            0.250           0.905               0.913            -0.013             0.288            0.935                0.982
+    null        drop hidden            0.012            0.251           0.885               0.926             0.054             0.310            0.920                0.953
+    null         hidden = 5            0.006            0.250           0.945               0.967             0.096             0.309            0.935                1.028
+    null  EM, annual totals           -0.008            0.261           0.915               0.933            -0.003             0.308            0.935                0.975
+    null    EM, months only           -0.011            0.257           0.910               0.952            -0.006             0.304            0.940                0.997
+  effect full data (oracle)            0.005            0.207           0.935               1.028             0.003             0.263            0.945                1.014
+  effect        drop hidden           -0.134            0.256           0.875               1.040            -0.184             0.338            0.880                1.030
+  effect         hidden = 5           -0.214            0.292           0.895               1.194            -0.275             0.386            0.860                1.114
+  effect  EM, annual totals            0.006            0.208           0.950               1.087             0.011             0.281            0.930                1.009
+  effect    EM, months only            0.007            0.207           0.955               1.099             0.011             0.285            0.935                1.000

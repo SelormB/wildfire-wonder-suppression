@@ -1,0 +1,34 @@
+using python: /projects/sbuaka@xsede.org/software/conda/envs/shadow/bin/python
+17:13:44 reading AQS
+/projects/sbuaka@xsede.org/wildfire/py/02_points_and_hms.py:36: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  d["Event Type"] = d["Event Type"].fillna("None").astype(str)   # pandas reads the string "None" as missing
+/projects/sbuaka@xsede.org/wildfire/py/02_points_and_hms.py:36: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  d["Event Type"] = d["Event Type"].fillna("None").astype(str)   # pandas reads the string "None" as missing
+/projects/sbuaka@xsede.org/wildfire/py/02_points_and_hms.py:36: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  d["Event Type"] = d["Event Type"].fillna("None").astype(str)   # pandas reads the string "None" as missing
+/projects/sbuaka@xsede.org/wildfire/py/02_points_and_hms.py:36: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  d["Event Type"] = d["Event Type"].fillna("None").astype(str)   # pandas reads the string "None" as missing
+/projects/sbuaka@xsede.org/wildfire/py/02_points_and_hms.py:36: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  d["Event Type"] = d["Event Type"].fillna("None").astype(str)   # pandas reads the string "None" as missing
+/projects/sbuaka@xsede.org/wildfire/py/02_points_and_hms.py:36: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  d["Event Type"] = d["Event Type"].fillna("None").astype(str)   # pandas reads the string "None" as missing
+/projects/sbuaka@xsede.org/wildfire/py/02_points_and_hms.py:36: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  d["Event Type"] = d["Event Type"].fillna("None").astype(str)   # pandas reads the string "None" as missing
+/projects/sbuaka@xsede.org/wildfire/py/02_points_and_hms.py:36: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  d["Event Type"] = d["Event Type"].fillna("None").astype(str)   # pandas reads the string "None" as missing
+/projects/sbuaka@xsede.org/wildfire/py/02_points_and_hms.py:36: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  d["Event Type"] = d["Event Type"].fillna("None").astype(str)   # pandas reads the string "None" as missing
+17:17:28 409 sites, 947,895 site-days
+Traceback (most recent call last):
+  File "/projects/sbuaka@xsede.org/wildfire/py/02_points_and_hms.py", line 150, in <module>
+    main()
+  File "/projects/sbuaka@xsede.org/wildfire/py/02_points_and_hms.py", line 125, in main
+    cty = load_counties(); cty.to_csv(os.path.join(DER, "counties.csv"), index=False)
+          ^^^^^^^^^^^^^^^
+  File "/projects/sbuaka@xsede.org/wildfire/py/02_points_and_hms.py", line 60, in load_counties
+    c = c[c.STATEFP.isin(["08", "49"])]
+          ^^^^^^^^^
+  File "/projects/sbuaka@xsede.org/software/conda/envs/shadow/lib/python3.11/site-packages/pandas/core/generic.py", line 6434, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'STATEFP'

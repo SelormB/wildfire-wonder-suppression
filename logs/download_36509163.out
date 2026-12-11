@@ -1,0 +1,64 @@
+AQS 88101 2006: 17,883 rows, 129 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2006_CO_UT_buffer.csv.gz
+AQS 88502 2006: 31,926 rows, 107 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2006_CO_UT_buffer.csv.gz
+AQS 88101 2007: 16,616 rows, 117 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2007_CO_UT_buffer.csv.gz
+AQS 88502 2007: 35,452 rows, 112 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2007_CO_UT_buffer.csv.gz
+AQS 88101 2008: 16,041 rows, 117 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2008_CO_UT_buffer.csv.gz
+AQS 88502 2008: 36,228 rows, 109 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2008_CO_UT_buffer.csv.gz
+AQS 88101 2009: 19,417 rows, 118 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2009_CO_UT_buffer.csv.gz
+AQS 88502 2009: 40,436 rows, 116 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2009_CO_UT_buffer.csv.gz
+AQS 88101 2010: 24,695 rows, 115 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2010_CO_UT_buffer.csv.gz
+AQS 88502 2010: 38,542 rows, 111 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2010_CO_UT_buffer.csv.gz
+AQS 88101 2011: 29,465 rows, 117 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2011_CO_UT_buffer.csv.gz
+AQS 88502 2011: 37,428 rows, 116 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2011_CO_UT_buffer.csv.gz
+AQS 88101 2012: 33,221 rows, 120 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2012_CO_UT_buffer.csv.gz
+AQS 88502 2012: 37,700 rows, 115 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2012_CO_UT_buffer.csv.gz
+AQS 88101 2013: 48,924 rows, 124 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2013_CO_UT_buffer.csv.gz
+AQS 88502 2013: 30,818 rows, 111 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2013_CO_UT_buffer.csv.gz
+AQS 88101 2014: 56,727 rows, 124 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2014_CO_UT_buffer.csv.gz
+AQS 88502 2014: 24,856 rows, 100 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2014_CO_UT_buffer.csv.gz
+AQS 88101 2015: 59,547 rows, 135 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2015_CO_UT_buffer.csv.gz
+AQS 88502 2015: 27,051 rows, 94 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2015_CO_UT_buffer.csv.gz
+AQS 88101 2016: 67,971 rows, 136 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2016_CO_UT_buffer.csv.gz
+AQS 88502 2016: 25,890 rows, 81 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2016_CO_UT_buffer.csv.gz
+AQS 88101 2017: 81,584 rows, 136 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2017_CO_UT_buffer.csv.gz
+AQS 88502 2017: 24,775 rows, 80 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2017_CO_UT_buffer.csv.gz
+AQS 88101 2018: 97,817 rows, 146 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2018_CO_UT_buffer.csv.gz
+AQS 88502 2018: 27,027 rows, 79 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2018_CO_UT_buffer.csv.gz
+AQS 88101 2019: 109,240 rows, 144 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2019_CO_UT_buffer.csv.gz
+AQS 88502 2019: 28,518 rows, 82 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2019_CO_UT_buffer.csv.gz
+skip /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2020_CO_UT_buffer.csv.gz
+skip /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2020_CO_UT_buffer.csv.gz
+AQS 88101 2021: 123,346 rows, 145 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2021_CO_UT_buffer.csv.gz
+AQS 88502 2021: 28,639 rows, 83 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2021_CO_UT_buffer.csv.gz
+AQS 88101 2022: 133,483 rows, 144 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2022_CO_UT_buffer.csv.gz
+AQS 88502 2022: 28,741 rows, 82 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2022_CO_UT_buffer.csv.gz
+AQS 88101 2023: 125,194 rows, 153 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2023_CO_UT_buffer.csv.gz
+AQS 88502 2023: 26,140 rows, 77 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2023_CO_UT_buffer.csv.gz
+AQS 88101 2024: 117,866 rows, 159 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2024_CO_UT_buffer.csv.gz
+AQS 88502 2024: 26,207 rows, 77 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2024_CO_UT_buffer.csv.gz
+AQS 88101 2025: 122,055 rows, 164 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2025_CO_UT_buffer.csv.gz
+AQS 88502 2025: 25,025 rows, 78 sites -> /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2025_CO_UT_buffer.csv.gz
+HMS 2006: downloaded 360, missing 5, files now 360
+HMS 2007: downloaded 363, missing 2, files now 363
+HMS 2008: downloaded 363, missing 3, files now 363
+HMS 2009: downloaded 363, missing 2, files now 363
+HMS 2010: downloaded 365, missing 0, files now 365
+HMS 2011: downloaded 365, missing 0, files now 365
+HMS 2012: downloaded 365, missing 1, files now 365
+HMS 2013: downloaded 365, missing 0, files now 365
+HMS 2014: downloaded 365, missing 0, files now 365
+HMS 2015: downloaded 363, missing 2, files now 363
+HMS 2016: downloaded 364, missing 2, files now 364
+HMS 2017: downloaded 365, missing 0, files now 365
+HMS 2018: downloaded 365, missing 0, files now 365
+HMS 2019: downloaded 365, missing 0, files now 365
+HMS 2020: downloaded 0, missing 0, files now 366
+HMS 2021: downloaded 365, missing 0, files now 365
+HMS 2022: downloaded 365, missing 0, files now 365
+HMS 2023: downloaded 365, missing 0, files now 365
+HMS 2024: downloaded 366, missing 0, files now 366
+HMS 2025: downloaded 365, missing 0, files now 365
+DONE downloads
+22M	/scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs
+512	/scratch/alpine/sbuaka@xsede.org/wildfire/raw/download_failures.txt
+761M	/scratch/alpine/sbuaka@xsede.org/wildfire/raw/hms

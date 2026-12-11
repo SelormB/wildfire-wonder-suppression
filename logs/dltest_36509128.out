@@ -1,0 +1,6 @@
+/projects/sbuaka@xsede.org/software/conda/envs/wildfire/share/bash-completion/completions/gdalinfo: line 52: syntax error near unexpected token `<'
+/projects/sbuaka@xsede.org/software/conda/envs/wildfire/share/bash-completion/completions/gdalinfo: line 52: `      mapfile -t COMPREPLY < <(compgen -W "$choices" --)'
+skip /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88101_2020_CO_UT_buffer.csv.gz
+skip /scratch/alpine/sbuaka@xsede.org/wildfire/raw/aqs/aqs_88502_2020_CO_UT_buffer.csv.gz
+HMS 2020: downloaded 0, missing 0, files now 366
+DONE downloads

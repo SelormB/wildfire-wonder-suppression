@@ -1,0 +1,46 @@
+Buffered leave-one-monitor-out CV (CO/UT monitors). RMSE in ug/m3 smoke PM2.5.
+Monitors within R km of the held-out monitor are removed from the kernel and the class mean.
+
+ buffer_km                                           model  held_out  rmse_day  rmse_month
+         0                        plume + monitors (fixed)       106    2.1064      0.7384
+         0  plume + monitors (best) (h=25, lam=1, eps=0.1)       106    2.1064      0.7384
+         0                                plume class only       106    3.1038      1.1356
+         0                                inverse distance       106    2.0235      0.7504
+        25                        plume + monitors (fixed)       106    2.5391      0.9286
+        25 plume + monitors (best) (h=100, lam=2, eps=0.1)       106    2.4138      0.8786
+        25                                plume class only       106    3.1630      1.1489
+        25                                inverse distance       106    2.3479      0.8934
+        50                        plume + monitors (fixed)       106    3.1163      1.1190
+        50 plume + monitors (best) (h=100, lam=2, eps=0.1)       106    2.6192      0.9223
+        50                                plume class only       106    3.2243      1.1625
+        50                                inverse distance       106    2.6008      0.9677
+       100                        plume + monitors (fixed)       106    3.3041      1.1848
+       100 plume + monitors (best) (h=100, lam=2, eps=0.1)       106    3.0181      1.0281
+       100                                plume class only       106    3.3041      1.1848
+       100                                inverse distance       106    2.9755      1.1183
+       200                        plume + monitors (fixed)       106    3.3825      1.2078
+       200 plume + monitors (best) (h=100, lam=0, eps=0.1)       106    3.3443      1.1938
+       200                                plume class only       106    3.3825      1.2078
+       200                                inverse distance       106    3.2965      1.2709
+
+Improvement of plume + monitors (fixed) over inverse distance, monthly RMSE:
+  R =   0 km: +1.6%  (plume 0.738 vs IDW 0.750)
+  R =  25 km: -3.9%  (plume 0.929 vs IDW 0.893)
+  R =  50 km: -15.6%  (plume 1.119 vs IDW 0.968)
+  R = 100 km: -5.9%  (plume 1.185 vs IDW 1.118)
+  R = 200 km: +5.0%  (plume 1.208 vs IDW 1.271)
+
+R = 0, by distance from the held-out monitor to its nearest other monitor:
+nearest_km                    model  held_out  rmse_day  rmse_month
+      0-25 plume + monitors (fixed)        76    2.1712      0.7675
+      0-25         plume class only        76    3.3466      1.2464
+      0-25         inverse distance        76    2.0980      0.7704
+     25-50 plume + monitors (fixed)        21    1.7593      0.6217
+     25-50         plume class only        21    1.7662      0.6109
+     25-50         inverse distance        21    1.6571      0.6569
+    50-100 plume + monitors (fixed)         7    1.9044      0.6501
+    50-100         plume class only         7    1.9193      0.6528
+    50-100         inverse distance         7    1.7178      0.7165
+   100-inf plume + monitors (fixed)         2    1.8676      0.5992
+   100-inf         plume class only         2    1.8676      0.5992
+   100-inf         inverse distance         2    1.8237      0.6589

@@ -1,0 +1,19 @@
+Panel: 22,320 county-months, 93 counties, 2006-2025
+hidden (suppressed) county-months: 10,321 (46.2%); missing: 0
+county-years by what the annual total tells us about the hidden months:
+  exact sum                                  877
+  total 1-9                                  739
+  nothing hidden                             244
+county-month smoke PM2.5: mean 0.69, 95th pct 2.99, max 23.61 ug/m3
+
+Rate ratio per 1 ug/m3 of monthly mean smoke PM2.5 (95% CI)
+                                      method  same month RR  same month lo  same month hi  previous month RR  total RR  total lo  total hi  total p
+EM, annual totals (point exposure, naive SE)         1.0010         0.9963         1.0057             1.0006    1.0016    0.9964    1.0068   0.5496
+                  EM, months only (naive SE)         1.0015         0.9969         1.0060             1.0004    1.0019    0.9969    1.0069   0.4624
+                          drop hidden months         1.0006         0.9955         1.0056             1.0010    1.0016    0.9965    1.0066   0.5404
+                                  hidden = 5         1.0021         0.9970         1.0073             1.0002    1.0023    0.9966    1.0080   0.4313
+              EM + MI (M=50), point exposure         1.0009         0.9957         1.0061             1.0006    1.0016    0.9956    1.0076   0.6118
+    EM + MI (M=50), ensemble exposure [MAIN]         1.0014         0.9961         1.0067             1.0010    1.0024    0.9963    1.0085   0.4478
+
+fraction of missing information, same-month effect: counts only 0.089; counts + exposure 0.119
+Adjusted for county monthly mean temperature (4-knot restricted cubic spline) and previous-month temperature, plus county, state x calendar month and year effects.

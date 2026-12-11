@@ -1,0 +1,1861 @@
+fips,name,year,days_ge35_mean,q05,q95
+08001,"Adams, Colorado",2006,0.024,0.0,0.0
+08003,"Alamosa, Colorado",2006,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2006,0.014,0.0,0.0
+08007,"Archuleta, Colorado",2006,0.0,0.0,0.0
+08009,"Baca, Colorado",2006,0.0,0.0,0.0
+08011,"Bent, Colorado",2006,0.0,0.0,0.0
+08013,"Boulder, Colorado",2006,0.0,0.0,0.0
+08014,"Broomfield, Colorado",2006,0.006,0.0,0.0
+08015,"Chaffee, Colorado",2006,0.0,0.0,0.0
+08017,"Cheyenne, Colorado",2006,0.0,0.0,0.0
+08019,"Clear Creek, Colorado",2006,0.0,0.0,0.0
+08021,"Conejos, Colorado",2006,0.0,0.0,0.0
+08023,"Costilla, Colorado",2006,0.0,0.0,0.0
+08025,"Crowley, Colorado",2006,0.0,0.0,0.0
+08027,"Custer, Colorado",2006,0.0,0.0,0.0
+08029,"Delta, Colorado",2006,0.0,0.0,0.0
+08031,"Denver, Colorado",2006,0.016,0.0,0.0
+08033,"Dolores, Colorado",2006,0.0,0.0,0.0
+08035,"Douglas, Colorado",2006,0.0,0.0,0.0
+08037,"Eagle, Colorado",2006,0.0,0.0,0.0
+08039,"Elbert, Colorado",2006,0.0,0.0,0.0
+08041,"El Paso, Colorado",2006,0.0,0.0,0.0
+08043,"Fremont, Colorado",2006,0.0,0.0,0.0
+08045,"Garfield, Colorado",2006,0.0,0.0,0.0
+08047,"Gilpin, Colorado",2006,0.0,0.0,0.0
+08049,"Grand, Colorado",2006,0.0,0.0,0.0
+08051,"Gunnison, Colorado",2006,0.0,0.0,0.0
+08053,"Hinsdale, Colorado",2006,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2006,0.0,0.0,0.0
+08057,"Jackson, Colorado",2006,0.0,0.0,0.0
+08059,"Jefferson, Colorado",2006,0.006,0.0,0.0
+08061,"Kiowa, Colorado",2006,0.0,0.0,0.0
+08063,"Kit Carson, Colorado",2006,0.0,0.0,0.0
+08065,"Lake, Colorado",2006,0.0,0.0,0.0
+08067,"La Plata, Colorado",2006,0.0,0.0,0.0
+08069,"Larimer, Colorado",2006,0.0,0.0,0.0
+08071,"Las Animas, Colorado",2006,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2006,0.0,0.0,0.0
+08075,"Logan, Colorado",2006,0.0,0.0,0.0
+08077,"Mesa, Colorado",2006,0.0,0.0,0.0
+08079,"Mineral, Colorado",2006,0.0,0.0,0.0
+08081,"Moffat, Colorado",2006,0.0,0.0,0.0
+08083,"Montezuma, Colorado",2006,0.0,0.0,0.0
+08085,"Montrose, Colorado",2006,0.0,0.0,0.0
+08087,"Morgan, Colorado",2006,0.0,0.0,0.0
+08089,"Otero, Colorado",2006,0.0,0.0,0.0
+08091,"Ouray, Colorado",2006,0.0,0.0,0.0
+08093,"Park, Colorado",2006,0.0,0.0,0.0
+08095,"Phillips, Colorado",2006,0.0,0.0,0.0
+08097,"Pitkin, Colorado",2006,0.0,0.0,0.0
+08099,"Prowers, Colorado",2006,0.0,0.0,0.0
+08101,"Pueblo, Colorado",2006,0.0,0.0,0.0
+08103,"Rio Blanco, Colorado",2006,0.0,0.0,0.0
+08105,"Rio Grande, Colorado",2006,0.0,0.0,0.0
+08107,"Routt, Colorado",2006,0.0,0.0,0.0
+08109,"Saguache, Colorado",2006,0.0,0.0,0.0
+08111,"San Juan, Colorado",2006,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2006,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2006,0.0,0.0,0.0
+08117,"Summit, Colorado",2006,0.0,0.0,0.0
+08119,"Teller, Colorado",2006,0.0,0.0,0.0
+08121,"Washington, Colorado",2006,0.0,0.0,0.0
+08123,"Weld, Colorado",2006,0.0,0.0,0.0
+08125,"Yuma, Colorado",2006,0.0,0.0,0.0
+49001,"Beaver, Utah",2006,0.0,0.0,0.0
+49003,"Box Elder, Utah",2006,0.038,0.0,0.0
+49005,"Cache, Utah",2006,0.276,0.0,1.0
+49007,"Carbon, Utah",2006,0.0,0.0,0.0
+49009,"Daggett, Utah",2006,0.0,0.0,0.0
+49011,"Davis, Utah",2006,0.0,0.0,0.0
+49013,"Duchesne, Utah",2006,0.0,0.0,0.0
+49015,"Emery, Utah",2006,0.0,0.0,0.0
+49017,"Garfield, Utah",2006,0.0,0.0,0.0
+49019,"Grand, Utah",2006,0.0,0.0,0.0
+49021,"Iron, Utah",2006,0.0,0.0,0.0
+49023,"Juab, Utah",2006,0.0,0.0,0.0
+49025,"Kane, Utah",2006,0.0,0.0,0.0
+49027,"Millard, Utah",2006,0.0,0.0,0.0
+49029,"Morgan, Utah",2006,0.0,0.0,0.0
+49031,"Piute, Utah",2006,0.0,0.0,0.0
+49033,"Rich, Utah",2006,0.0,0.0,0.0
+49035,"Salt Lake, Utah",2006,0.0,0.0,0.0
+49037,"San Juan, Utah",2006,0.0,0.0,0.0
+49039,"Sanpete, Utah",2006,0.0,0.0,0.0
+49041,"Sevier, Utah",2006,0.0,0.0,0.0
+49043,"Summit, Utah",2006,0.0,0.0,0.0
+49045,"Tooele, Utah",2006,0.0,0.0,0.0
+49047,"Uintah, Utah",2006,0.0,0.0,0.0
+49049,"Utah, Utah",2006,0.0,0.0,0.0
+49051,"Wasatch, Utah",2006,0.0,0.0,0.0
+49053,"Washington, Utah",2006,0.0,0.0,0.0
+49055,"Wayne, Utah",2006,0.0,0.0,0.0
+49057,"Weber, Utah",2006,0.0,0.0,0.0
+08001,"Adams, Colorado",2007,1.508,0.0,2.0
+08003,"Alamosa, Colorado",2007,0.002,0.0,0.0
+08005,"Arapahoe, Colorado",2007,1.73,1.0,2.0
+08007,"Archuleta, Colorado",2007,0.002,0.0,0.0
+08009,"Baca, Colorado",2007,0.002,0.0,0.0
+08011,"Bent, Colorado",2007,0.002,0.0,0.0
+08013,"Boulder, Colorado",2007,0.15,0.0,1.0
+08014,"Broomfield, Colorado",2007,0.942,0.0,2.0
+08015,"Chaffee, Colorado",2007,0.002,0.0,0.0
+08017,"Cheyenne, Colorado",2007,0.002,0.0,0.0
+08019,"Clear Creek, Colorado",2007,0.018,0.0,0.0
+08021,"Conejos, Colorado",2007,0.002,0.0,0.0
+08023,"Costilla, Colorado",2007,0.002,0.0,0.0
+08025,"Crowley, Colorado",2007,0.002,0.0,0.0
+08027,"Custer, Colorado",2007,0.002,0.0,0.0
+08029,"Delta, Colorado",2007,0.002,0.0,0.0
+08031,"Denver, Colorado",2007,1.714,1.0,2.0
+08033,"Dolores, Colorado",2007,0.002,0.0,0.0
+08035,"Douglas, Colorado",2007,1.286,0.0,2.0
+08037,"Eagle, Colorado",2007,0.002,0.0,0.0
+08039,"Elbert, Colorado",2007,0.0,0.0,0.0
+08041,"El Paso, Colorado",2007,0.002,0.0,0.0
+08043,"Fremont, Colorado",2007,0.002,0.0,0.0
+08045,"Garfield, Colorado",2007,0.002,0.0,0.0
+08047,"Gilpin, Colorado",2007,0.006,0.0,0.0
+08049,"Grand, Colorado",2007,0.002,0.0,0.0
+08051,"Gunnison, Colorado",2007,0.002,0.0,0.0
+08053,"Hinsdale, Colorado",2007,0.002,0.0,0.0
+08055,"Huerfano, Colorado",2007,0.002,0.0,0.0
+08057,"Jackson, Colorado",2007,0.002,0.0,0.0
+08059,"Jefferson, Colorado",2007,1.684,1.0,2.0
+08061,"Kiowa, Colorado",2007,0.002,0.0,0.0
+08063,"Kit Carson, Colorado",2007,0.002,0.0,0.0
+08065,"Lake, Colorado",2007,0.002,0.0,0.0
+08067,"La Plata, Colorado",2007,0.0,0.0,0.0
+08069,"Larimer, Colorado",2007,0.002,0.0,0.0
+08071,"Las Animas, Colorado",2007,0.002,0.0,0.0
+08073,"Lincoln, Colorado",2007,0.002,0.0,0.0
+08075,"Logan, Colorado",2007,0.002,0.0,0.0
+08077,"Mesa, Colorado",2007,0.002,0.0,0.0
+08079,"Mineral, Colorado",2007,0.002,0.0,0.0
+08081,"Moffat, Colorado",2007,0.002,0.0,0.0
+08083,"Montezuma, Colorado",2007,0.002,0.0,0.0
+08085,"Montrose, Colorado",2007,0.002,0.0,0.0
+08087,"Morgan, Colorado",2007,0.002,0.0,0.0
+08089,"Otero, Colorado",2007,0.002,0.0,0.0
+08091,"Ouray, Colorado",2007,0.002,0.0,0.0
+08093,"Park, Colorado",2007,0.002,0.0,0.0
+08095,"Phillips, Colorado",2007,0.002,0.0,0.0
+08097,"Pitkin, Colorado",2007,0.002,0.0,0.0
+08099,"Prowers, Colorado",2007,0.002,0.0,0.0
+08101,"Pueblo, Colorado",2007,0.002,0.0,0.0
+08103,"Rio Blanco, Colorado",2007,0.002,0.0,0.0
+08105,"Rio Grande, Colorado",2007,0.002,0.0,0.0
+08107,"Routt, Colorado",2007,0.002,0.0,0.0
+08109,"Saguache, Colorado",2007,0.002,0.0,0.0
+08111,"San Juan, Colorado",2007,0.002,0.0,0.0
+08113,"San Miguel, Colorado",2007,0.002,0.0,0.0
+08115,"Sedgwick, Colorado",2007,0.002,0.0,0.0
+08117,"Summit, Colorado",2007,0.002,0.0,0.0
+08119,"Teller, Colorado",2007,0.002,0.0,0.0
+08121,"Washington, Colorado",2007,0.002,0.0,0.0
+08123,"Weld, Colorado",2007,0.062,0.0,1.0
+08125,"Yuma, Colorado",2007,0.002,0.0,0.0
+49001,"Beaver, Utah",2007,0.002,0.0,0.0
+49003,"Box Elder, Utah",2007,1.33,0.0,3.0
+49005,"Cache, Utah",2007,1.08,0.0,3.0
+49007,"Carbon, Utah",2007,0.002,0.0,0.0
+49009,"Daggett, Utah",2007,0.002,0.0,0.0
+49011,"Davis, Utah",2007,4.492,3.0,7.0
+49013,"Duchesne, Utah",2007,0.002,0.0,0.0
+49015,"Emery, Utah",2007,0.002,0.0,0.0
+49017,"Garfield, Utah",2007,0.002,0.0,0.0
+49019,"Grand, Utah",2007,0.002,0.0,0.0
+49021,"Iron, Utah",2007,0.002,0.0,0.0
+49023,"Juab, Utah",2007,0.016,0.0,0.0
+49025,"Kane, Utah",2007,0.002,0.0,0.0
+49027,"Millard, Utah",2007,0.002,0.0,0.0
+49029,"Morgan, Utah",2007,3.862,2.0,6.0
+49031,"Piute, Utah",2007,0.002,0.0,0.0
+49033,"Rich, Utah",2007,0.002,0.0,0.0
+49035,"Salt Lake, Utah",2007,4.752,2.0,7.0
+49037,"San Juan, Utah",2007,0.002,0.0,0.0
+49039,"Sanpete, Utah",2007,0.002,0.0,0.0
+49041,"Sevier, Utah",2007,0.002,0.0,0.0
+49043,"Summit, Utah",2007,3.434,1.0,6.0
+49045,"Tooele, Utah",2007,1.93,0.0,4.0
+49047,"Uintah, Utah",2007,0.002,0.0,0.0
+49049,"Utah, Utah",2007,4.866,1.0,8.0
+49051,"Wasatch, Utah",2007,3.298,1.0,7.0
+49053,"Washington, Utah",2007,0.002,0.0,0.0
+49055,"Wayne, Utah",2007,0.002,0.0,0.0
+49057,"Weber, Utah",2007,3.516,1.0,6.0
+08001,"Adams, Colorado",2008,0.0,0.0,0.0
+08003,"Alamosa, Colorado",2008,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2008,0.0,0.0,0.0
+08007,"Archuleta, Colorado",2008,0.0,0.0,0.0
+08009,"Baca, Colorado",2008,0.0,0.0,0.0
+08011,"Bent, Colorado",2008,0.0,0.0,0.0
+08013,"Boulder, Colorado",2008,0.0,0.0,0.0
+08014,"Broomfield, Colorado",2008,0.0,0.0,0.0
+08015,"Chaffee, Colorado",2008,0.0,0.0,0.0
+08017,"Cheyenne, Colorado",2008,0.0,0.0,0.0
+08019,"Clear Creek, Colorado",2008,0.0,0.0,0.0
+08021,"Conejos, Colorado",2008,0.0,0.0,0.0
+08023,"Costilla, Colorado",2008,0.0,0.0,0.0
+08025,"Crowley, Colorado",2008,0.0,0.0,0.0
+08027,"Custer, Colorado",2008,0.0,0.0,0.0
+08029,"Delta, Colorado",2008,0.0,0.0,0.0
+08031,"Denver, Colorado",2008,0.0,0.0,0.0
+08033,"Dolores, Colorado",2008,0.0,0.0,0.0
+08035,"Douglas, Colorado",2008,0.0,0.0,0.0
+08037,"Eagle, Colorado",2008,0.0,0.0,0.0
+08039,"Elbert, Colorado",2008,0.0,0.0,0.0
+08041,"El Paso, Colorado",2008,0.0,0.0,0.0
+08043,"Fremont, Colorado",2008,0.0,0.0,0.0
+08045,"Garfield, Colorado",2008,0.0,0.0,0.0
+08047,"Gilpin, Colorado",2008,0.0,0.0,0.0
+08049,"Grand, Colorado",2008,0.0,0.0,0.0
+08051,"Gunnison, Colorado",2008,0.0,0.0,0.0
+08053,"Hinsdale, Colorado",2008,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2008,0.0,0.0,0.0
+08057,"Jackson, Colorado",2008,0.0,0.0,0.0
+08059,"Jefferson, Colorado",2008,0.0,0.0,0.0
+08061,"Kiowa, Colorado",2008,0.0,0.0,0.0
+08063,"Kit Carson, Colorado",2008,0.0,0.0,0.0
+08065,"Lake, Colorado",2008,0.0,0.0,0.0
+08067,"La Plata, Colorado",2008,0.0,0.0,0.0
+08069,"Larimer, Colorado",2008,0.0,0.0,0.0
+08071,"Las Animas, Colorado",2008,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2008,0.0,0.0,0.0
+08075,"Logan, Colorado",2008,0.0,0.0,0.0
+08077,"Mesa, Colorado",2008,0.0,0.0,0.0
+08079,"Mineral, Colorado",2008,0.0,0.0,0.0
+08081,"Moffat, Colorado",2008,0.0,0.0,0.0
+08083,"Montezuma, Colorado",2008,0.0,0.0,0.0
+08085,"Montrose, Colorado",2008,0.0,0.0,0.0
+08087,"Morgan, Colorado",2008,0.0,0.0,0.0
+08089,"Otero, Colorado",2008,0.0,0.0,0.0
+08091,"Ouray, Colorado",2008,0.0,0.0,0.0
+08093,"Park, Colorado",2008,0.0,0.0,0.0
+08095,"Phillips, Colorado",2008,0.0,0.0,0.0
+08097,"Pitkin, Colorado",2008,0.0,0.0,0.0
+08099,"Prowers, Colorado",2008,0.0,0.0,0.0
+08101,"Pueblo, Colorado",2008,0.0,0.0,0.0
+08103,"Rio Blanco, Colorado",2008,0.0,0.0,0.0
+08105,"Rio Grande, Colorado",2008,0.0,0.0,0.0
+08107,"Routt, Colorado",2008,0.0,0.0,0.0
+08109,"Saguache, Colorado",2008,0.0,0.0,0.0
+08111,"San Juan, Colorado",2008,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2008,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2008,0.0,0.0,0.0
+08117,"Summit, Colorado",2008,0.0,0.0,0.0
+08119,"Teller, Colorado",2008,0.0,0.0,0.0
+08121,"Washington, Colorado",2008,0.0,0.0,0.0
+08123,"Weld, Colorado",2008,0.0,0.0,0.0
+08125,"Yuma, Colorado",2008,0.0,0.0,0.0
+49001,"Beaver, Utah",2008,0.0,0.0,0.0
+49003,"Box Elder, Utah",2008,1.608,0.0,3.0
+49005,"Cache, Utah",2008,1.932,0.0,4.0
+49007,"Carbon, Utah",2008,0.0,0.0,0.0
+49009,"Daggett, Utah",2008,0.0,0.0,0.0
+49011,"Davis, Utah",2008,0.62,0.0,2.0
+49013,"Duchesne, Utah",2008,0.0,0.0,0.0
+49015,"Emery, Utah",2008,0.0,0.0,0.0
+49017,"Garfield, Utah",2008,0.0,0.0,0.0
+49019,"Grand, Utah",2008,0.0,0.0,0.0
+49021,"Iron, Utah",2008,0.0,0.0,0.0
+49023,"Juab, Utah",2008,0.0,0.0,0.0
+49025,"Kane, Utah",2008,0.0,0.0,0.0
+49027,"Millard, Utah",2008,0.0,0.0,0.0
+49029,"Morgan, Utah",2008,0.348,0.0,1.0
+49031,"Piute, Utah",2008,0.0,0.0,0.0
+49033,"Rich, Utah",2008,0.052,0.0,0.0
+49035,"Salt Lake, Utah",2008,0.946,0.0,2.0
+49037,"San Juan, Utah",2008,0.0,0.0,0.0
+49039,"Sanpete, Utah",2008,0.0,0.0,0.0
+49041,"Sevier, Utah",2008,0.0,0.0,0.0
+49043,"Summit, Utah",2008,0.212,0.0,1.0
+49045,"Tooele, Utah",2008,0.084,0.0,1.0
+49047,"Uintah, Utah",2008,0.0,0.0,0.0
+49049,"Utah, Utah",2008,0.516,0.0,2.0
+49051,"Wasatch, Utah",2008,0.01,0.0,0.0
+49053,"Washington, Utah",2008,0.0,0.0,0.0
+49055,"Wayne, Utah",2008,0.0,0.0,0.0
+49057,"Weber, Utah",2008,0.468,0.0,1.0
+08001,"Adams, Colorado",2009,0.0,0.0,0.0
+08003,"Alamosa, Colorado",2009,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2009,0.0,0.0,0.0
+08007,"Archuleta, Colorado",2009,0.0,0.0,0.0
+08009,"Baca, Colorado",2009,0.0,0.0,0.0
+08011,"Bent, Colorado",2009,0.0,0.0,0.0
+08013,"Boulder, Colorado",2009,0.0,0.0,0.0
+08014,"Broomfield, Colorado",2009,0.0,0.0,0.0
+08015,"Chaffee, Colorado",2009,0.0,0.0,0.0
+08017,"Cheyenne, Colorado",2009,0.0,0.0,0.0
+08019,"Clear Creek, Colorado",2009,0.0,0.0,0.0
+08021,"Conejos, Colorado",2009,0.0,0.0,0.0
+08023,"Costilla, Colorado",2009,0.0,0.0,0.0
+08025,"Crowley, Colorado",2009,0.0,0.0,0.0
+08027,"Custer, Colorado",2009,0.0,0.0,0.0
+08029,"Delta, Colorado",2009,0.0,0.0,0.0
+08031,"Denver, Colorado",2009,0.0,0.0,0.0
+08033,"Dolores, Colorado",2009,0.0,0.0,0.0
+08035,"Douglas, Colorado",2009,0.0,0.0,0.0
+08037,"Eagle, Colorado",2009,0.0,0.0,0.0
+08039,"Elbert, Colorado",2009,0.0,0.0,0.0
+08041,"El Paso, Colorado",2009,0.0,0.0,0.0
+08043,"Fremont, Colorado",2009,0.0,0.0,0.0
+08045,"Garfield, Colorado",2009,0.0,0.0,0.0
+08047,"Gilpin, Colorado",2009,0.0,0.0,0.0
+08049,"Grand, Colorado",2009,0.0,0.0,0.0
+08051,"Gunnison, Colorado",2009,0.0,0.0,0.0
+08053,"Hinsdale, Colorado",2009,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2009,0.0,0.0,0.0
+08057,"Jackson, Colorado",2009,0.0,0.0,0.0
+08059,"Jefferson, Colorado",2009,0.0,0.0,0.0
+08061,"Kiowa, Colorado",2009,0.0,0.0,0.0
+08063,"Kit Carson, Colorado",2009,0.0,0.0,0.0
+08065,"Lake, Colorado",2009,0.0,0.0,0.0
+08067,"La Plata, Colorado",2009,0.0,0.0,0.0
+08069,"Larimer, Colorado",2009,0.0,0.0,0.0
+08071,"Las Animas, Colorado",2009,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2009,0.0,0.0,0.0
+08075,"Logan, Colorado",2009,0.0,0.0,0.0
+08077,"Mesa, Colorado",2009,0.402,0.0,1.0
+08079,"Mineral, Colorado",2009,0.0,0.0,0.0
+08081,"Moffat, Colorado",2009,0.0,0.0,0.0
+08083,"Montezuma, Colorado",2009,0.0,0.0,0.0
+08085,"Montrose, Colorado",2009,0.0,0.0,0.0
+08087,"Morgan, Colorado",2009,0.0,0.0,0.0
+08089,"Otero, Colorado",2009,0.0,0.0,0.0
+08091,"Ouray, Colorado",2009,0.0,0.0,0.0
+08093,"Park, Colorado",2009,0.0,0.0,0.0
+08095,"Phillips, Colorado",2009,0.0,0.0,0.0
+08097,"Pitkin, Colorado",2009,0.0,0.0,0.0
+08099,"Prowers, Colorado",2009,0.0,0.0,0.0
+08101,"Pueblo, Colorado",2009,0.0,0.0,0.0
+08103,"Rio Blanco, Colorado",2009,0.0,0.0,0.0
+08105,"Rio Grande, Colorado",2009,0.0,0.0,0.0
+08107,"Routt, Colorado",2009,0.0,0.0,0.0
+08109,"Saguache, Colorado",2009,0.0,0.0,0.0
+08111,"San Juan, Colorado",2009,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2009,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2009,0.0,0.0,0.0
+08117,"Summit, Colorado",2009,0.0,0.0,0.0
+08119,"Teller, Colorado",2009,0.0,0.0,0.0
+08121,"Washington, Colorado",2009,0.0,0.0,0.0
+08123,"Weld, Colorado",2009,0.0,0.0,0.0
+08125,"Yuma, Colorado",2009,0.0,0.0,0.0
+49001,"Beaver, Utah",2009,0.0,0.0,0.0
+49003,"Box Elder, Utah",2009,0.114,0.0,1.0
+49005,"Cache, Utah",2009,0.494,0.0,2.0
+49007,"Carbon, Utah",2009,0.0,0.0,0.0
+49009,"Daggett, Utah",2009,0.0,0.0,0.0
+49011,"Davis, Utah",2009,0.278,0.0,1.0
+49013,"Duchesne, Utah",2009,0.0,0.0,0.0
+49015,"Emery, Utah",2009,0.0,0.0,0.0
+49017,"Garfield, Utah",2009,0.0,0.0,0.0
+49019,"Grand, Utah",2009,0.0,0.0,0.0
+49021,"Iron, Utah",2009,0.0,0.0,0.0
+49023,"Juab, Utah",2009,0.004,0.0,0.0
+49025,"Kane, Utah",2009,0.0,0.0,0.0
+49027,"Millard, Utah",2009,0.0,0.0,0.0
+49029,"Morgan, Utah",2009,0.08,0.0,1.0
+49031,"Piute, Utah",2009,0.0,0.0,0.0
+49033,"Rich, Utah",2009,0.002,0.0,0.0
+49035,"Salt Lake, Utah",2009,1.354,0.0,4.0
+49037,"San Juan, Utah",2009,0.0,0.0,0.0
+49039,"Sanpete, Utah",2009,0.0,0.0,0.0
+49041,"Sevier, Utah",2009,0.0,0.0,0.0
+49043,"Summit, Utah",2009,0.826,0.0,3.0
+49045,"Tooele, Utah",2009,1.444,0.0,3.0
+49047,"Uintah, Utah",2009,0.0,0.0,0.0
+49049,"Utah, Utah",2009,2.236,0.0,4.0
+49051,"Wasatch, Utah",2009,1.552,0.0,4.0
+49053,"Washington, Utah",2009,0.0,0.0,0.0
+49055,"Wayne, Utah",2009,0.0,0.0,0.0
+49057,"Weber, Utah",2009,0.422,0.0,1.0
+08001,"Adams, Colorado",2010,0.0,0.0,0.0
+08003,"Alamosa, Colorado",2010,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2010,0.0,0.0,0.0
+08007,"Archuleta, Colorado",2010,0.0,0.0,0.0
+08009,"Baca, Colorado",2010,0.0,0.0,0.0
+08011,"Bent, Colorado",2010,0.0,0.0,0.0
+08013,"Boulder, Colorado",2010,0.078,0.0,1.0
+08014,"Broomfield, Colorado",2010,0.0,0.0,0.0
+08015,"Chaffee, Colorado",2010,0.0,0.0,0.0
+08017,"Cheyenne, Colorado",2010,0.0,0.0,0.0
+08019,"Clear Creek, Colorado",2010,0.0,0.0,0.0
+08021,"Conejos, Colorado",2010,0.0,0.0,0.0
+08023,"Costilla, Colorado",2010,0.0,0.0,0.0
+08025,"Crowley, Colorado",2010,0.0,0.0,0.0
+08027,"Custer, Colorado",2010,0.0,0.0,0.0
+08029,"Delta, Colorado",2010,0.0,0.0,0.0
+08031,"Denver, Colorado",2010,0.0,0.0,0.0
+08033,"Dolores, Colorado",2010,0.0,0.0,0.0
+08035,"Douglas, Colorado",2010,0.0,0.0,0.0
+08037,"Eagle, Colorado",2010,0.0,0.0,0.0
+08039,"Elbert, Colorado",2010,0.0,0.0,0.0
+08041,"El Paso, Colorado",2010,0.0,0.0,0.0
+08043,"Fremont, Colorado",2010,0.0,0.0,0.0
+08045,"Garfield, Colorado",2010,0.0,0.0,0.0
+08047,"Gilpin, Colorado",2010,0.0,0.0,0.0
+08049,"Grand, Colorado",2010,0.0,0.0,0.0
+08051,"Gunnison, Colorado",2010,0.0,0.0,0.0
+08053,"Hinsdale, Colorado",2010,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2010,0.0,0.0,0.0
+08057,"Jackson, Colorado",2010,0.0,0.0,0.0
+08059,"Jefferson, Colorado",2010,0.0,0.0,0.0
+08061,"Kiowa, Colorado",2010,0.0,0.0,0.0
+08063,"Kit Carson, Colorado",2010,0.0,0.0,0.0
+08065,"Lake, Colorado",2010,0.0,0.0,0.0
+08067,"La Plata, Colorado",2010,0.0,0.0,0.0
+08069,"Larimer, Colorado",2010,0.0,0.0,0.0
+08071,"Las Animas, Colorado",2010,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2010,0.0,0.0,0.0
+08075,"Logan, Colorado",2010,0.0,0.0,0.0
+08077,"Mesa, Colorado",2010,0.0,0.0,0.0
+08079,"Mineral, Colorado",2010,0.0,0.0,0.0
+08081,"Moffat, Colorado",2010,0.0,0.0,0.0
+08083,"Montezuma, Colorado",2010,0.0,0.0,0.0
+08085,"Montrose, Colorado",2010,0.0,0.0,0.0
+08087,"Morgan, Colorado",2010,0.0,0.0,0.0
+08089,"Otero, Colorado",2010,0.0,0.0,0.0
+08091,"Ouray, Colorado",2010,0.0,0.0,0.0
+08093,"Park, Colorado",2010,0.0,0.0,0.0
+08095,"Phillips, Colorado",2010,0.0,0.0,0.0
+08097,"Pitkin, Colorado",2010,0.0,0.0,0.0
+08099,"Prowers, Colorado",2010,0.0,0.0,0.0
+08101,"Pueblo, Colorado",2010,0.0,0.0,0.0
+08103,"Rio Blanco, Colorado",2010,0.0,0.0,0.0
+08105,"Rio Grande, Colorado",2010,0.0,0.0,0.0
+08107,"Routt, Colorado",2010,0.0,0.0,0.0
+08109,"Saguache, Colorado",2010,0.0,0.0,0.0
+08111,"San Juan, Colorado",2010,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2010,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2010,0.0,0.0,0.0
+08117,"Summit, Colorado",2010,0.0,0.0,0.0
+08119,"Teller, Colorado",2010,0.0,0.0,0.0
+08121,"Washington, Colorado",2010,0.0,0.0,0.0
+08123,"Weld, Colorado",2010,0.0,0.0,0.0
+08125,"Yuma, Colorado",2010,0.0,0.0,0.0
+49001,"Beaver, Utah",2010,0.0,0.0,0.0
+49003,"Box Elder, Utah",2010,0.052,0.0,1.0
+49005,"Cache, Utah",2010,0.244,0.0,1.0
+49007,"Carbon, Utah",2010,0.0,0.0,0.0
+49009,"Daggett, Utah",2010,0.0,0.0,0.0
+49011,"Davis, Utah",2010,0.86,0.0,2.0
+49013,"Duchesne, Utah",2010,0.0,0.0,0.0
+49015,"Emery, Utah",2010,0.0,0.0,0.0
+49017,"Garfield, Utah",2010,0.0,0.0,0.0
+49019,"Grand, Utah",2010,0.0,0.0,0.0
+49021,"Iron, Utah",2010,0.0,0.0,0.0
+49023,"Juab, Utah",2010,0.0,0.0,0.0
+49025,"Kane, Utah",2010,0.0,0.0,0.0
+49027,"Millard, Utah",2010,0.0,0.0,0.0
+49029,"Morgan, Utah",2010,0.626,0.0,1.0
+49031,"Piute, Utah",2010,0.0,0.0,0.0
+49033,"Rich, Utah",2010,0.0,0.0,0.0
+49035,"Salt Lake, Utah",2010,1.31,1.0,3.0
+49037,"San Juan, Utah",2010,0.0,0.0,0.0
+49039,"Sanpete, Utah",2010,0.0,0.0,0.0
+49041,"Sevier, Utah",2010,0.0,0.0,0.0
+49043,"Summit, Utah",2010,0.764,0.0,1.0
+49045,"Tooele, Utah",2010,0.954,0.0,2.0
+49047,"Uintah, Utah",2010,0.0,0.0,0.0
+49049,"Utah, Utah",2010,1.0,1.0,1.0
+49051,"Wasatch, Utah",2010,0.9,0.0,1.0
+49053,"Washington, Utah",2010,0.0,0.0,0.0
+49055,"Wayne, Utah",2010,0.0,0.0,0.0
+49057,"Weber, Utah",2010,0.642,0.0,1.0
+08001,"Adams, Colorado",2011,0.0,0.0,0.0
+08003,"Alamosa, Colorado",2011,0.062,0.0,1.0
+08005,"Arapahoe, Colorado",2011,0.0,0.0,0.0
+08007,"Archuleta, Colorado",2011,0.0,0.0,0.0
+08009,"Baca, Colorado",2011,0.0,0.0,0.0
+08011,"Bent, Colorado",2011,0.0,0.0,0.0
+08013,"Boulder, Colorado",2011,0.0,0.0,0.0
+08014,"Broomfield, Colorado",2011,0.0,0.0,0.0
+08015,"Chaffee, Colorado",2011,0.0,0.0,0.0
+08017,"Cheyenne, Colorado",2011,0.0,0.0,0.0
+08019,"Clear Creek, Colorado",2011,0.0,0.0,0.0
+08021,"Conejos, Colorado",2011,0.062,0.0,1.0
+08023,"Costilla, Colorado",2011,0.062,0.0,1.0
+08025,"Crowley, Colorado",2011,0.0,0.0,0.0
+08027,"Custer, Colorado",2011,0.0,0.0,0.0
+08029,"Delta, Colorado",2011,0.062,0.0,1.0
+08031,"Denver, Colorado",2011,0.0,0.0,0.0
+08033,"Dolores, Colorado",2011,0.062,0.0,1.0
+08035,"Douglas, Colorado",2011,0.0,0.0,0.0
+08037,"Eagle, Colorado",2011,0.0,0.0,0.0
+08039,"Elbert, Colorado",2011,0.0,0.0,0.0
+08041,"El Paso, Colorado",2011,0.0,0.0,0.0
+08043,"Fremont, Colorado",2011,0.0,0.0,0.0
+08045,"Garfield, Colorado",2011,0.0,0.0,0.0
+08047,"Gilpin, Colorado",2011,0.0,0.0,0.0
+08049,"Grand, Colorado",2011,0.06,0.0,1.0
+08051,"Gunnison, Colorado",2011,0.0,0.0,0.0
+08053,"Hinsdale, Colorado",2011,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2011,0.0,0.0,0.0
+08057,"Jackson, Colorado",2011,0.0,0.0,0.0
+08059,"Jefferson, Colorado",2011,0.0,0.0,0.0
+08061,"Kiowa, Colorado",2011,0.0,0.0,0.0
+08063,"Kit Carson, Colorado",2011,0.0,0.0,0.0
+08065,"Lake, Colorado",2011,0.0,0.0,0.0
+08067,"La Plata, Colorado",2011,0.0,0.0,0.0
+08069,"Larimer, Colorado",2011,0.056,0.0,1.0
+08071,"Las Animas, Colorado",2011,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2011,0.0,0.0,0.0
+08075,"Logan, Colorado",2011,0.0,0.0,0.0
+08077,"Mesa, Colorado",2011,0.0,0.0,0.0
+08079,"Mineral, Colorado",2011,0.062,0.0,1.0
+08081,"Moffat, Colorado",2011,0.0,0.0,0.0
+08083,"Montezuma, Colorado",2011,0.062,0.0,1.0
+08085,"Montrose, Colorado",2011,0.062,0.0,1.0
+08087,"Morgan, Colorado",2011,0.0,0.0,0.0
+08089,"Otero, Colorado",2011,0.0,0.0,0.0
+08091,"Ouray, Colorado",2011,0.0,0.0,0.0
+08093,"Park, Colorado",2011,0.0,0.0,0.0
+08095,"Phillips, Colorado",2011,0.0,0.0,0.0
+08097,"Pitkin, Colorado",2011,0.0,0.0,0.0
+08099,"Prowers, Colorado",2011,0.0,0.0,0.0
+08101,"Pueblo, Colorado",2011,0.0,0.0,0.0
+08103,"Rio Blanco, Colorado",2011,0.0,0.0,0.0
+08105,"Rio Grande, Colorado",2011,0.062,0.0,1.0
+08107,"Routt, Colorado",2011,0.0,0.0,0.0
+08109,"Saguache, Colorado",2011,0.062,0.0,1.0
+08111,"San Juan, Colorado",2011,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2011,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2011,0.0,0.0,0.0
+08117,"Summit, Colorado",2011,0.0,0.0,0.0
+08119,"Teller, Colorado",2011,0.0,0.0,0.0
+08121,"Washington, Colorado",2011,0.0,0.0,0.0
+08123,"Weld, Colorado",2011,0.0,0.0,0.0
+08125,"Yuma, Colorado",2011,0.0,0.0,0.0
+49001,"Beaver, Utah",2011,0.0,0.0,0.0
+49003,"Box Elder, Utah",2011,1.888,0.0,4.0
+49005,"Cache, Utah",2011,2.574,0.0,4.0
+49007,"Carbon, Utah",2011,0.0,0.0,0.0
+49009,"Daggett, Utah",2011,0.0,0.0,0.0
+49011,"Davis, Utah",2011,0.438,0.0,2.0
+49013,"Duchesne, Utah",2011,1.134,0.0,3.0
+49015,"Emery, Utah",2011,0.0,0.0,0.0
+49017,"Garfield, Utah",2011,0.0,0.0,0.0
+49019,"Grand, Utah",2011,0.0,0.0,0.0
+49021,"Iron, Utah",2011,0.0,0.0,0.0
+49023,"Juab, Utah",2011,0.0,0.0,0.0
+49025,"Kane, Utah",2011,0.0,0.0,0.0
+49027,"Millard, Utah",2011,0.0,0.0,0.0
+49029,"Morgan, Utah",2011,0.384,0.0,2.0
+49031,"Piute, Utah",2011,0.0,0.0,0.0
+49033,"Rich, Utah",2011,0.288,0.0,2.0
+49035,"Salt Lake, Utah",2011,0.298,0.0,1.0
+49037,"San Juan, Utah",2011,0.0,0.0,0.0
+49039,"Sanpete, Utah",2011,0.0,0.0,0.0
+49041,"Sevier, Utah",2011,0.0,0.0,0.0
+49043,"Summit, Utah",2011,0.11,0.0,1.0
+49045,"Tooele, Utah",2011,0.0,0.0,0.0
+49047,"Uintah, Utah",2011,0.0,0.0,0.0
+49049,"Utah, Utah",2011,0.0,0.0,0.0
+49051,"Wasatch, Utah",2011,0.0,0.0,0.0
+49053,"Washington, Utah",2011,0.0,0.0,0.0
+49055,"Wayne, Utah",2011,0.0,0.0,0.0
+49057,"Weber, Utah",2011,1.124,0.0,3.0
+08001,"Adams, Colorado",2012,0.082,0.0,1.0
+08003,"Alamosa, Colorado",2012,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2012,0.082,0.0,1.0
+08007,"Archuleta, Colorado",2012,0.0,0.0,0.0
+08009,"Baca, Colorado",2012,0.456,0.0,1.0
+08011,"Bent, Colorado",2012,0.526,0.0,2.0
+08013,"Boulder, Colorado",2012,0.146,0.0,1.0
+08014,"Broomfield, Colorado",2012,0.024,0.0,0.0
+08015,"Chaffee, Colorado",2012,0.0,0.0,0.0
+08017,"Cheyenne, Colorado",2012,0.802,0.0,2.0
+08019,"Clear Creek, Colorado",2012,0.0,0.0,0.0
+08021,"Conejos, Colorado",2012,0.0,0.0,0.0
+08023,"Costilla, Colorado",2012,0.0,0.0,0.0
+08025,"Crowley, Colorado",2012,0.438,0.0,1.0
+08027,"Custer, Colorado",2012,0.0,0.0,0.0
+08029,"Delta, Colorado",2012,0.0,0.0,0.0
+08031,"Denver, Colorado",2012,0.082,0.0,1.0
+08033,"Dolores, Colorado",2012,0.0,0.0,0.0
+08035,"Douglas, Colorado",2012,0.082,0.0,1.0
+08037,"Eagle, Colorado",2012,0.0,0.0,0.0
+08039,"Elbert, Colorado",2012,0.396,0.0,1.0
+08041,"El Paso, Colorado",2012,0.438,0.0,1.0
+08043,"Fremont, Colorado",2012,0.0,0.0,0.0
+08045,"Garfield, Colorado",2012,0.0,0.0,0.0
+08047,"Gilpin, Colorado",2012,0.0,0.0,0.0
+08049,"Grand, Colorado",2012,0.004,0.0,0.0
+08051,"Gunnison, Colorado",2012,0.0,0.0,0.0
+08053,"Hinsdale, Colorado",2012,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2012,0.0,0.0,0.0
+08057,"Jackson, Colorado",2012,0.11,0.0,1.0
+08059,"Jefferson, Colorado",2012,0.06,0.0,1.0
+08061,"Kiowa, Colorado",2012,0.802,0.0,2.0
+08063,"Kit Carson, Colorado",2012,0.636,0.0,2.0
+08065,"Lake, Colorado",2012,0.0,0.0,0.0
+08067,"La Plata, Colorado",2012,0.0,0.0,0.0
+08069,"Larimer, Colorado",2012,0.286,0.0,2.0
+08071,"Las Animas, Colorado",2012,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2012,0.608,0.0,2.0
+08075,"Logan, Colorado",2012,0.46,0.0,2.0
+08077,"Mesa, Colorado",2012,0.0,0.0,0.0
+08079,"Mineral, Colorado",2012,0.0,0.0,0.0
+08081,"Moffat, Colorado",2012,0.166,0.0,1.0
+08083,"Montezuma, Colorado",2012,0.0,0.0,0.0
+08085,"Montrose, Colorado",2012,0.0,0.0,0.0
+08087,"Morgan, Colorado",2012,0.184,0.0,1.0
+08089,"Otero, Colorado",2012,0.466,0.0,1.0
+08091,"Ouray, Colorado",2012,0.0,0.0,0.0
+08093,"Park, Colorado",2012,0.0,0.0,0.0
+08095,"Phillips, Colorado",2012,0.59,0.0,3.0
+08097,"Pitkin, Colorado",2012,0.0,0.0,0.0
+08099,"Prowers, Colorado",2012,0.802,0.0,2.0
+08101,"Pueblo, Colorado",2012,0.438,0.0,1.0
+08103,"Rio Blanco, Colorado",2012,0.064,0.0,1.0
+08105,"Rio Grande, Colorado",2012,0.0,0.0,0.0
+08107,"Routt, Colorado",2012,0.0,0.0,0.0
+08109,"Saguache, Colorado",2012,0.0,0.0,0.0
+08111,"San Juan, Colorado",2012,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2012,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2012,0.314,0.0,2.0
+08117,"Summit, Colorado",2012,0.0,0.0,0.0
+08119,"Teller, Colorado",2012,0.438,0.0,1.0
+08121,"Washington, Colorado",2012,0.456,0.0,2.0
+08123,"Weld, Colorado",2012,0.568,0.0,2.0
+08125,"Yuma, Colorado",2012,0.59,0.0,3.0
+49001,"Beaver, Utah",2012,0.0,0.0,0.0
+49003,"Box Elder, Utah",2012,0.038,0.0,0.0
+49005,"Cache, Utah",2012,0.024,0.0,0.0
+49007,"Carbon, Utah",2012,0.106,0.0,1.0
+49009,"Daggett, Utah",2012,0.272,0.0,1.0
+49011,"Davis, Utah",2012,0.356,0.0,1.0
+49013,"Duchesne, Utah",2012,0.974,0.0,2.0
+49015,"Emery, Utah",2012,0.0,0.0,0.0
+49017,"Garfield, Utah",2012,0.0,0.0,0.0
+49019,"Grand, Utah",2012,0.0,0.0,0.0
+49021,"Iron, Utah",2012,0.0,0.0,0.0
+49023,"Juab, Utah",2012,0.0,0.0,0.0
+49025,"Kane, Utah",2012,0.0,0.0,0.0
+49027,"Millard, Utah",2012,0.0,0.0,0.0
+49029,"Morgan, Utah",2012,0.536,0.0,1.0
+49031,"Piute, Utah",2012,0.0,0.0,0.0
+49033,"Rich, Utah",2012,0.06,0.0,0.0
+49035,"Salt Lake, Utah",2012,0.0,0.0,0.0
+49037,"San Juan, Utah",2012,0.0,0.0,0.0
+49039,"Sanpete, Utah",2012,0.0,0.0,0.0
+49041,"Sevier, Utah",2012,0.0,0.0,0.0
+49043,"Summit, Utah",2012,0.0,0.0,0.0
+49045,"Tooele, Utah",2012,0.0,0.0,0.0
+49047,"Uintah, Utah",2012,0.482,0.0,1.0
+49049,"Utah, Utah",2012,0.0,0.0,0.0
+49051,"Wasatch, Utah",2012,0.0,0.0,0.0
+49053,"Washington, Utah",2012,0.0,0.0,0.0
+49055,"Wayne, Utah",2012,0.0,0.0,0.0
+49057,"Weber, Utah",2012,0.632,0.0,1.0
+08001,"Adams, Colorado",2013,0.0,0.0,0.0
+08003,"Alamosa, Colorado",2013,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2013,0.0,0.0,0.0
+08007,"Archuleta, Colorado",2013,0.058,0.0,1.0
+08009,"Baca, Colorado",2013,0.0,0.0,0.0
+08011,"Bent, Colorado",2013,0.0,0.0,0.0
+08013,"Boulder, Colorado",2013,0.0,0.0,0.0
+08014,"Broomfield, Colorado",2013,0.0,0.0,0.0
+08015,"Chaffee, Colorado",2013,0.036,0.0,0.0
+08017,"Cheyenne, Colorado",2013,0.0,0.0,0.0
+08019,"Clear Creek, Colorado",2013,0.0,0.0,0.0
+08021,"Conejos, Colorado",2013,0.0,0.0,0.0
+08023,"Costilla, Colorado",2013,0.0,0.0,0.0
+08025,"Crowley, Colorado",2013,0.0,0.0,0.0
+08027,"Custer, Colorado",2013,0.0,0.0,0.0
+08029,"Delta, Colorado",2013,0.036,0.0,0.0
+08031,"Denver, Colorado",2013,0.0,0.0,0.0
+08033,"Dolores, Colorado",2013,0.036,0.0,0.0
+08035,"Douglas, Colorado",2013,0.0,0.0,0.0
+08037,"Eagle, Colorado",2013,0.0,0.0,0.0
+08039,"Elbert, Colorado",2013,0.0,0.0,0.0
+08041,"El Paso, Colorado",2013,0.0,0.0,0.0
+08043,"Fremont, Colorado",2013,0.0,0.0,0.0
+08045,"Garfield, Colorado",2013,0.036,0.0,0.0
+08047,"Gilpin, Colorado",2013,0.0,0.0,0.0
+08049,"Grand, Colorado",2013,0.0,0.0,0.0
+08051,"Gunnison, Colorado",2013,0.036,0.0,0.0
+08053,"Hinsdale, Colorado",2013,0.036,0.0,0.0
+08055,"Huerfano, Colorado",2013,0.0,0.0,0.0
+08057,"Jackson, Colorado",2013,0.0,0.0,0.0
+08059,"Jefferson, Colorado",2013,0.0,0.0,0.0
+08061,"Kiowa, Colorado",2013,0.0,0.0,0.0
+08063,"Kit Carson, Colorado",2013,0.0,0.0,0.0
+08065,"Lake, Colorado",2013,0.0,0.0,0.0
+08067,"La Plata, Colorado",2013,0.19,0.0,1.0
+08069,"Larimer, Colorado",2013,0.0,0.0,0.0
+08071,"Las Animas, Colorado",2013,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2013,0.0,0.0,0.0
+08075,"Logan, Colorado",2013,0.0,0.0,0.0
+08077,"Mesa, Colorado",2013,0.036,0.0,0.0
+08079,"Mineral, Colorado",2013,0.036,0.0,0.0
+08081,"Moffat, Colorado",2013,0.0,0.0,0.0
+08083,"Montezuma, Colorado",2013,0.11,0.0,1.0
+08085,"Montrose, Colorado",2013,0.036,0.0,0.0
+08087,"Morgan, Colorado",2013,0.0,0.0,0.0
+08089,"Otero, Colorado",2013,0.0,0.0,0.0
+08091,"Ouray, Colorado",2013,0.036,0.0,0.0
+08093,"Park, Colorado",2013,0.0,0.0,0.0
+08095,"Phillips, Colorado",2013,0.0,0.0,0.0
+08097,"Pitkin, Colorado",2013,0.036,0.0,0.0
+08099,"Prowers, Colorado",2013,0.0,0.0,0.0
+08101,"Pueblo, Colorado",2013,0.0,0.0,0.0
+08103,"Rio Blanco, Colorado",2013,0.0,0.0,0.0
+08105,"Rio Grande, Colorado",2013,0.0,0.0,0.0
+08107,"Routt, Colorado",2013,0.0,0.0,0.0
+08109,"Saguache, Colorado",2013,0.0,0.0,0.0
+08111,"San Juan, Colorado",2013,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2013,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2013,0.0,0.0,0.0
+08117,"Summit, Colorado",2013,0.0,0.0,0.0
+08119,"Teller, Colorado",2013,0.0,0.0,0.0
+08121,"Washington, Colorado",2013,0.0,0.0,0.0
+08123,"Weld, Colorado",2013,0.0,0.0,0.0
+08125,"Yuma, Colorado",2013,0.0,0.0,0.0
+49001,"Beaver, Utah",2013,0.0,0.0,0.0
+49003,"Box Elder, Utah",2013,6.038,0.0,11.05
+49005,"Cache, Utah",2013,9.672,0.0,18.0
+49007,"Carbon, Utah",2013,0.0,0.0,0.0
+49009,"Daggett, Utah",2013,0.0,0.0,0.0
+49011,"Davis, Utah",2013,2.498,0.0,5.0
+49013,"Duchesne, Utah",2013,0.0,0.0,0.0
+49015,"Emery, Utah",2013,0.0,0.0,0.0
+49017,"Garfield, Utah",2013,0.0,0.0,0.0
+49019,"Grand, Utah",2013,0.036,0.0,0.0
+49021,"Iron, Utah",2013,0.0,0.0,0.0
+49023,"Juab, Utah",2013,0.322,0.0,1.0
+49025,"Kane, Utah",2013,0.036,0.0,0.0
+49027,"Millard, Utah",2013,0.0,0.0,0.0
+49029,"Morgan, Utah",2013,1.94,0.0,5.0
+49031,"Piute, Utah",2013,0.0,0.0,0.0
+49033,"Rich, Utah",2013,0.748,0.0,4.0
+49035,"Salt Lake, Utah",2013,3.054,0.0,6.0
+49037,"San Juan, Utah",2013,0.036,0.0,0.0
+49039,"Sanpete, Utah",2013,0.0,0.0,0.0
+49041,"Sevier, Utah",2013,0.0,0.0,0.0
+49043,"Summit, Utah",2013,1.534,0.0,4.0
+49045,"Tooele, Utah",2013,0.124,0.0,1.0
+49047,"Uintah, Utah",2013,0.0,0.0,0.0
+49049,"Utah, Utah",2013,12.35,0.0,16.0
+49051,"Wasatch, Utah",2013,8.31,0.0,13.0
+49053,"Washington, Utah",2013,0.0,0.0,0.0
+49055,"Wayne, Utah",2013,0.0,0.0,0.0
+49057,"Weber, Utah",2013,3.566,0.0,7.0
+08001,"Adams, Colorado",2014,0.44,0.0,1.0
+08003,"Alamosa, Colorado",2014,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2014,0.464,0.0,1.0
+08007,"Archuleta, Colorado",2014,0.0,0.0,0.0
+08009,"Baca, Colorado",2014,0.0,0.0,0.0
+08011,"Bent, Colorado",2014,0.0,0.0,0.0
+08013,"Boulder, Colorado",2014,0.522,0.0,2.0
+08014,"Broomfield, Colorado",2014,0.508,0.0,1.0
+08015,"Chaffee, Colorado",2014,0.0,0.0,0.0
+08017,"Cheyenne, Colorado",2014,0.0,0.0,0.0
+08019,"Clear Creek, Colorado",2014,0.0,0.0,0.0
+08021,"Conejos, Colorado",2014,0.0,0.0,0.0
+08023,"Costilla, Colorado",2014,0.0,0.0,0.0
+08025,"Crowley, Colorado",2014,0.0,0.0,0.0
+08027,"Custer, Colorado",2014,0.0,0.0,0.0
+08029,"Delta, Colorado",2014,0.0,0.0,0.0
+08031,"Denver, Colorado",2014,0.528,0.0,1.0
+08033,"Dolores, Colorado",2014,0.0,0.0,0.0
+08035,"Douglas, Colorado",2014,0.262,0.0,1.0
+08037,"Eagle, Colorado",2014,0.0,0.0,0.0
+08039,"Elbert, Colorado",2014,0.0,0.0,0.0
+08041,"El Paso, Colorado",2014,0.0,0.0,0.0
+08043,"Fremont, Colorado",2014,0.0,0.0,0.0
+08045,"Garfield, Colorado",2014,0.0,0.0,0.0
+08047,"Gilpin, Colorado",2014,0.084,0.0,1.0
+08049,"Grand, Colorado",2014,0.0,0.0,0.0
+08051,"Gunnison, Colorado",2014,0.0,0.0,0.0
+08053,"Hinsdale, Colorado",2014,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2014,0.0,0.0,0.0
+08057,"Jackson, Colorado",2014,0.0,0.0,0.0
+08059,"Jefferson, Colorado",2014,0.51,0.0,1.0
+08061,"Kiowa, Colorado",2014,0.0,0.0,0.0
+08063,"Kit Carson, Colorado",2014,0.0,0.0,0.0
+08065,"Lake, Colorado",2014,0.0,0.0,0.0
+08067,"La Plata, Colorado",2014,0.0,0.0,0.0
+08069,"Larimer, Colorado",2014,0.0,0.0,0.0
+08071,"Las Animas, Colorado",2014,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2014,0.0,0.0,0.0
+08075,"Logan, Colorado",2014,0.0,0.0,0.0
+08077,"Mesa, Colorado",2014,0.0,0.0,0.0
+08079,"Mineral, Colorado",2014,0.0,0.0,0.0
+08081,"Moffat, Colorado",2014,0.0,0.0,0.0
+08083,"Montezuma, Colorado",2014,0.0,0.0,0.0
+08085,"Montrose, Colorado",2014,0.0,0.0,0.0
+08087,"Morgan, Colorado",2014,0.0,0.0,0.0
+08089,"Otero, Colorado",2014,0.0,0.0,0.0
+08091,"Ouray, Colorado",2014,0.0,0.0,0.0
+08093,"Park, Colorado",2014,0.0,0.0,0.0
+08095,"Phillips, Colorado",2014,0.0,0.0,0.0
+08097,"Pitkin, Colorado",2014,0.0,0.0,0.0
+08099,"Prowers, Colorado",2014,0.0,0.0,0.0
+08101,"Pueblo, Colorado",2014,0.0,0.0,0.0
+08103,"Rio Blanco, Colorado",2014,0.0,0.0,0.0
+08105,"Rio Grande, Colorado",2014,0.0,0.0,0.0
+08107,"Routt, Colorado",2014,0.0,0.0,0.0
+08109,"Saguache, Colorado",2014,0.0,0.0,0.0
+08111,"San Juan, Colorado",2014,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2014,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2014,0.0,0.0,0.0
+08117,"Summit, Colorado",2014,0.0,0.0,0.0
+08119,"Teller, Colorado",2014,0.0,0.0,0.0
+08121,"Washington, Colorado",2014,0.0,0.0,0.0
+08123,"Weld, Colorado",2014,0.3,0.0,1.0
+08125,"Yuma, Colorado",2014,0.0,0.0,0.0
+49001,"Beaver, Utah",2014,0.0,0.0,0.0
+49003,"Box Elder, Utah",2014,0.236,0.0,1.0
+49005,"Cache, Utah",2014,0.018,0.0,0.0
+49007,"Carbon, Utah",2014,0.0,0.0,0.0
+49009,"Daggett, Utah",2014,0.0,0.0,0.0
+49011,"Davis, Utah",2014,0.386,0.0,1.0
+49013,"Duchesne, Utah",2014,0.0,0.0,0.0
+49015,"Emery, Utah",2014,0.0,0.0,0.0
+49017,"Garfield, Utah",2014,0.0,0.0,0.0
+49019,"Grand, Utah",2014,0.0,0.0,0.0
+49021,"Iron, Utah",2014,0.0,0.0,0.0
+49023,"Juab, Utah",2014,0.0,0.0,0.0
+49025,"Kane, Utah",2014,0.0,0.0,0.0
+49027,"Millard, Utah",2014,0.0,0.0,0.0
+49029,"Morgan, Utah",2014,0.468,0.0,1.05
+49031,"Piute, Utah",2014,0.0,0.0,0.0
+49033,"Rich, Utah",2014,0.0,0.0,0.0
+49035,"Salt Lake, Utah",2014,0.0,0.0,0.0
+49037,"San Juan, Utah",2014,0.0,0.0,0.0
+49039,"Sanpete, Utah",2014,0.0,0.0,0.0
+49041,"Sevier, Utah",2014,0.0,0.0,0.0
+49043,"Summit, Utah",2014,0.0,0.0,0.0
+49045,"Tooele, Utah",2014,0.0,0.0,0.0
+49047,"Uintah, Utah",2014,0.0,0.0,0.0
+49049,"Utah, Utah",2014,0.0,0.0,0.0
+49051,"Wasatch, Utah",2014,0.0,0.0,0.0
+49053,"Washington, Utah",2014,0.0,0.0,0.0
+49055,"Wayne, Utah",2014,0.0,0.0,0.0
+49057,"Weber, Utah",2014,0.792,0.0,2.0
+08001,"Adams, Colorado",2015,2.006,1.0,3.0
+08003,"Alamosa, Colorado",2015,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2015,2.042,1.0,3.0
+08007,"Archuleta, Colorado",2015,0.0,0.0,0.0
+08009,"Baca, Colorado",2015,0.0,0.0,0.0
+08011,"Bent, Colorado",2015,0.0,0.0,0.0
+08013,"Boulder, Colorado",2015,0.414,0.0,1.0
+08014,"Broomfield, Colorado",2015,0.972,0.0,2.0
+08015,"Chaffee, Colorado",2015,0.0,0.0,0.0
+08017,"Cheyenne, Colorado",2015,0.0,0.0,0.0
+08019,"Clear Creek, Colorado",2015,0.006,0.0,0.0
+08021,"Conejos, Colorado",2015,0.0,0.0,0.0
+08023,"Costilla, Colorado",2015,0.0,0.0,0.0
+08025,"Crowley, Colorado",2015,0.0,0.0,0.0
+08027,"Custer, Colorado",2015,0.0,0.0,0.0
+08029,"Delta, Colorado",2015,0.0,0.0,0.0
+08031,"Denver, Colorado",2015,1.18,0.0,2.0
+08033,"Dolores, Colorado",2015,0.0,0.0,0.0
+08035,"Douglas, Colorado",2015,0.646,0.0,1.0
+08037,"Eagle, Colorado",2015,0.0,0.0,0.0
+08039,"Elbert, Colorado",2015,0.964,1.0,1.0
+08041,"El Paso, Colorado",2015,0.0,0.0,0.0
+08043,"Fremont, Colorado",2015,0.0,0.0,0.0
+08045,"Garfield, Colorado",2015,0.002,0.0,0.0
+08047,"Gilpin, Colorado",2015,0.068,0.0,1.0
+08049,"Grand, Colorado",2015,0.0,0.0,0.0
+08051,"Gunnison, Colorado",2015,0.0,0.0,0.0
+08053,"Hinsdale, Colorado",2015,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2015,0.0,0.0,0.0
+08057,"Jackson, Colorado",2015,0.0,0.0,0.0
+08059,"Jefferson, Colorado",2015,1.144,0.0,2.0
+08061,"Kiowa, Colorado",2015,0.0,0.0,0.0
+08063,"Kit Carson, Colorado",2015,0.958,1.0,1.0
+08065,"Lake, Colorado",2015,0.0,0.0,0.0
+08067,"La Plata, Colorado",2015,0.0,0.0,0.0
+08069,"Larimer, Colorado",2015,0.642,0.0,1.0
+08071,"Las Animas, Colorado",2015,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2015,0.958,1.0,1.0
+08075,"Logan, Colorado",2015,0.958,1.0,1.0
+08077,"Mesa, Colorado",2015,0.0,0.0,0.0
+08079,"Mineral, Colorado",2015,0.0,0.0,0.0
+08081,"Moffat, Colorado",2015,0.0,0.0,0.0
+08083,"Montezuma, Colorado",2015,0.0,0.0,0.0
+08085,"Montrose, Colorado",2015,0.0,0.0,0.0
+08087,"Morgan, Colorado",2015,0.958,1.0,1.0
+08089,"Otero, Colorado",2015,0.0,0.0,0.0
+08091,"Ouray, Colorado",2015,0.0,0.0,0.0
+08093,"Park, Colorado",2015,0.0,0.0,0.0
+08095,"Phillips, Colorado",2015,0.958,1.0,1.0
+08097,"Pitkin, Colorado",2015,0.0,0.0,0.0
+08099,"Prowers, Colorado",2015,0.0,0.0,0.0
+08101,"Pueblo, Colorado",2015,0.0,0.0,0.0
+08103,"Rio Blanco, Colorado",2015,0.0,0.0,0.0
+08105,"Rio Grande, Colorado",2015,0.0,0.0,0.0
+08107,"Routt, Colorado",2015,0.0,0.0,0.0
+08109,"Saguache, Colorado",2015,0.0,0.0,0.0
+08111,"San Juan, Colorado",2015,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2015,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2015,0.958,1.0,1.0
+08117,"Summit, Colorado",2015,0.0,0.0,0.0
+08119,"Teller, Colorado",2015,0.0,0.0,0.0
+08121,"Washington, Colorado",2015,0.958,1.0,1.0
+08123,"Weld, Colorado",2015,0.814,0.0,2.0
+08125,"Yuma, Colorado",2015,0.958,1.0,1.0
+49001,"Beaver, Utah",2015,0.0,0.0,0.0
+49003,"Box Elder, Utah",2015,1.488,0.0,3.0
+49005,"Cache, Utah",2015,2.112,0.0,3.0
+49007,"Carbon, Utah",2015,0.0,0.0,0.0
+49009,"Daggett, Utah",2015,0.0,0.0,0.0
+49011,"Davis, Utah",2015,0.0,0.0,0.0
+49013,"Duchesne, Utah",2015,0.0,0.0,0.0
+49015,"Emery, Utah",2015,0.0,0.0,0.0
+49017,"Garfield, Utah",2015,0.0,0.0,0.0
+49019,"Grand, Utah",2015,0.0,0.0,0.0
+49021,"Iron, Utah",2015,0.0,0.0,0.0
+49023,"Juab, Utah",2015,0.0,0.0,0.0
+49025,"Kane, Utah",2015,0.0,0.0,0.0
+49027,"Millard, Utah",2015,0.0,0.0,0.0
+49029,"Morgan, Utah",2015,0.0,0.0,0.0
+49031,"Piute, Utah",2015,0.0,0.0,0.0
+49033,"Rich, Utah",2015,0.502,0.0,1.0
+49035,"Salt Lake, Utah",2015,0.008,0.0,0.0
+49037,"San Juan, Utah",2015,0.0,0.0,0.0
+49039,"Sanpete, Utah",2015,0.0,0.0,0.0
+49041,"Sevier, Utah",2015,0.0,0.0,0.0
+49043,"Summit, Utah",2015,0.0,0.0,0.0
+49045,"Tooele, Utah",2015,0.01,0.0,0.0
+49047,"Uintah, Utah",2015,0.0,0.0,0.0
+49049,"Utah, Utah",2015,0.0,0.0,0.0
+49051,"Wasatch, Utah",2015,0.0,0.0,0.0
+49053,"Washington, Utah",2015,0.0,0.0,0.0
+49055,"Wayne, Utah",2015,0.0,0.0,0.0
+49057,"Weber, Utah",2015,0.0,0.0,0.0
+08001,"Adams, Colorado",2016,0.0,0.0,0.0
+08003,"Alamosa, Colorado",2016,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2016,0.0,0.0,0.0
+08007,"Archuleta, Colorado",2016,0.0,0.0,0.0
+08009,"Baca, Colorado",2016,0.0,0.0,0.0
+08011,"Bent, Colorado",2016,0.0,0.0,0.0
+08013,"Boulder, Colorado",2016,0.0,0.0,0.0
+08014,"Broomfield, Colorado",2016,0.0,0.0,0.0
+08015,"Chaffee, Colorado",2016,0.0,0.0,0.0
+08017,"Cheyenne, Colorado",2016,0.0,0.0,0.0
+08019,"Clear Creek, Colorado",2016,0.0,0.0,0.0
+08021,"Conejos, Colorado",2016,0.0,0.0,0.0
+08023,"Costilla, Colorado",2016,0.0,0.0,0.0
+08025,"Crowley, Colorado",2016,0.0,0.0,0.0
+08027,"Custer, Colorado",2016,0.0,0.0,0.0
+08029,"Delta, Colorado",2016,0.0,0.0,0.0
+08031,"Denver, Colorado",2016,0.0,0.0,0.0
+08033,"Dolores, Colorado",2016,0.0,0.0,0.0
+08035,"Douglas, Colorado",2016,0.0,0.0,0.0
+08037,"Eagle, Colorado",2016,0.0,0.0,0.0
+08039,"Elbert, Colorado",2016,0.0,0.0,0.0
+08041,"El Paso, Colorado",2016,0.0,0.0,0.0
+08043,"Fremont, Colorado",2016,0.0,0.0,0.0
+08045,"Garfield, Colorado",2016,0.0,0.0,0.0
+08047,"Gilpin, Colorado",2016,0.0,0.0,0.0
+08049,"Grand, Colorado",2016,0.0,0.0,0.0
+08051,"Gunnison, Colorado",2016,0.0,0.0,0.0
+08053,"Hinsdale, Colorado",2016,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2016,0.0,0.0,0.0
+08057,"Jackson, Colorado",2016,0.0,0.0,0.0
+08059,"Jefferson, Colorado",2016,0.0,0.0,0.0
+08061,"Kiowa, Colorado",2016,0.0,0.0,0.0
+08063,"Kit Carson, Colorado",2016,0.0,0.0,0.0
+08065,"Lake, Colorado",2016,0.0,0.0,0.0
+08067,"La Plata, Colorado",2016,0.0,0.0,0.0
+08069,"Larimer, Colorado",2016,0.0,0.0,0.0
+08071,"Las Animas, Colorado",2016,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2016,0.0,0.0,0.0
+08075,"Logan, Colorado",2016,0.0,0.0,0.0
+08077,"Mesa, Colorado",2016,0.0,0.0,0.0
+08079,"Mineral, Colorado",2016,0.0,0.0,0.0
+08081,"Moffat, Colorado",2016,0.0,0.0,0.0
+08083,"Montezuma, Colorado",2016,0.0,0.0,0.0
+08085,"Montrose, Colorado",2016,0.0,0.0,0.0
+08087,"Morgan, Colorado",2016,0.0,0.0,0.0
+08089,"Otero, Colorado",2016,0.0,0.0,0.0
+08091,"Ouray, Colorado",2016,0.0,0.0,0.0
+08093,"Park, Colorado",2016,0.0,0.0,0.0
+08095,"Phillips, Colorado",2016,0.0,0.0,0.0
+08097,"Pitkin, Colorado",2016,0.0,0.0,0.0
+08099,"Prowers, Colorado",2016,0.0,0.0,0.0
+08101,"Pueblo, Colorado",2016,0.0,0.0,0.0
+08103,"Rio Blanco, Colorado",2016,0.0,0.0,0.0
+08105,"Rio Grande, Colorado",2016,0.0,0.0,0.0
+08107,"Routt, Colorado",2016,0.0,0.0,0.0
+08109,"Saguache, Colorado",2016,0.0,0.0,0.0
+08111,"San Juan, Colorado",2016,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2016,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2016,0.0,0.0,0.0
+08117,"Summit, Colorado",2016,0.0,0.0,0.0
+08119,"Teller, Colorado",2016,0.0,0.0,0.0
+08121,"Washington, Colorado",2016,0.0,0.0,0.0
+08123,"Weld, Colorado",2016,0.0,0.0,0.0
+08125,"Yuma, Colorado",2016,0.0,0.0,0.0
+49001,"Beaver, Utah",2016,0.0,0.0,0.0
+49003,"Box Elder, Utah",2016,0.844,0.0,2.0
+49005,"Cache, Utah",2016,0.706,0.0,1.0
+49007,"Carbon, Utah",2016,0.0,0.0,0.0
+49009,"Daggett, Utah",2016,0.0,0.0,0.0
+49011,"Davis, Utah",2016,2.958,2.0,6.0
+49013,"Duchesne, Utah",2016,0.0,0.0,0.0
+49015,"Emery, Utah",2016,0.0,0.0,0.0
+49017,"Garfield, Utah",2016,0.0,0.0,0.0
+49019,"Grand, Utah",2016,0.0,0.0,0.0
+49021,"Iron, Utah",2016,0.0,0.0,0.0
+49023,"Juab, Utah",2016,0.0,0.0,0.0
+49025,"Kane, Utah",2016,0.0,0.0,0.0
+49027,"Millard, Utah",2016,0.0,0.0,0.0
+49029,"Morgan, Utah",2016,2.084,0.0,4.0
+49031,"Piute, Utah",2016,0.0,0.0,0.0
+49033,"Rich, Utah",2016,0.0,0.0,0.0
+49035,"Salt Lake, Utah",2016,3.528,1.0,6.0
+49037,"San Juan, Utah",2016,0.0,0.0,0.0
+49039,"Sanpete, Utah",2016,0.0,0.0,0.0
+49041,"Sevier, Utah",2016,0.0,0.0,0.0
+49043,"Summit, Utah",2016,2.004,0.0,5.0
+49045,"Tooele, Utah",2016,0.286,0.0,2.05
+49047,"Uintah, Utah",2016,0.0,0.0,0.0
+49049,"Utah, Utah",2016,2.158,0.0,5.0
+49051,"Wasatch, Utah",2016,0.63,0.0,1.0
+49053,"Washington, Utah",2016,0.0,0.0,0.0
+49055,"Wayne, Utah",2016,0.0,0.0,0.0
+49057,"Weber, Utah",2016,1.356,0.0,3.0
+08001,"Adams, Colorado",2017,0.826,0.0,1.0
+08003,"Alamosa, Colorado",2017,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2017,0.782,0.0,1.0
+08007,"Archuleta, Colorado",2017,0.0,0.0,0.0
+08009,"Baca, Colorado",2017,0.978,0.0,1.0
+08011,"Bent, Colorado",2017,2.184,1.0,3.0
+08013,"Boulder, Colorado",2017,0.994,1.0,1.0
+08014,"Broomfield, Colorado",2017,0.946,0.0,1.0
+08015,"Chaffee, Colorado",2017,0.0,0.0,0.0
+08017,"Cheyenne, Colorado",2017,2.184,1.0,3.0
+08019,"Clear Creek, Colorado",2017,0.048,0.0,0.0
+08021,"Conejos, Colorado",2017,0.0,0.0,0.0
+08023,"Costilla, Colorado",2017,0.946,0.0,1.0
+08025,"Crowley, Colorado",2017,0.946,0.0,1.0
+08027,"Custer, Colorado",2017,0.0,0.0,0.0
+08029,"Delta, Colorado",2017,0.0,0.0,0.0
+08031,"Denver, Colorado",2017,0.768,0.0,1.0
+08033,"Dolores, Colorado",2017,0.0,0.0,0.0
+08035,"Douglas, Colorado",2017,0.734,0.0,1.0
+08037,"Eagle, Colorado",2017,0.948,0.0,1.0
+08039,"Elbert, Colorado",2017,1.842,0.0,3.0
+08041,"El Paso, Colorado",2017,1.558,1.0,2.0
+08043,"Fremont, Colorado",2017,0.0,0.0,0.0
+08045,"Garfield, Colorado",2017,0.0,0.0,0.0
+08047,"Gilpin, Colorado",2017,0.056,0.0,0.0
+08049,"Grand, Colorado",2017,0.946,0.0,1.0
+08051,"Gunnison, Colorado",2017,0.0,0.0,0.0
+08053,"Hinsdale, Colorado",2017,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2017,0.0,0.0,0.0
+08057,"Jackson, Colorado",2017,0.946,0.0,1.0
+08059,"Jefferson, Colorado",2017,0.846,0.0,1.0
+08061,"Kiowa, Colorado",2017,2.184,1.0,3.0
+08063,"Kit Carson, Colorado",2017,1.286,0.0,2.0
+08065,"Lake, Colorado",2017,0.032,0.0,0.0
+08067,"La Plata, Colorado",2017,0.0,0.0,0.0
+08069,"Larimer, Colorado",2017,1.288,1.0,3.0
+08071,"Las Animas, Colorado",2017,0.946,0.0,1.0
+08073,"Lincoln, Colorado",2017,2.184,1.0,3.0
+08075,"Logan, Colorado",2017,0.34,0.0,1.0
+08077,"Mesa, Colorado",2017,0.0,0.0,0.0
+08079,"Mineral, Colorado",2017,0.0,0.0,0.0
+08081,"Moffat, Colorado",2017,2.946,2.0,3.0
+08083,"Montezuma, Colorado",2017,0.0,0.0,0.0
+08085,"Montrose, Colorado",2017,0.0,0.0,0.0
+08087,"Morgan, Colorado",2017,2.186,1.0,3.0
+08089,"Otero, Colorado",2017,0.946,0.0,1.0
+08091,"Ouray, Colorado",2017,0.0,0.0,0.0
+08093,"Park, Colorado",2017,0.962,1.0,1.0
+08095,"Phillips, Colorado",2017,0.34,0.0,1.0
+08097,"Pitkin, Colorado",2017,0.0,0.0,0.0
+08099,"Prowers, Colorado",2017,2.184,1.0,3.0
+08101,"Pueblo, Colorado",2017,0.946,0.0,1.0
+08103,"Rio Blanco, Colorado",2017,1.93,1.0,2.0
+08105,"Rio Grande, Colorado",2017,0.0,0.0,0.0
+08107,"Routt, Colorado",2017,2.056,2.0,3.0
+08109,"Saguache, Colorado",2017,0.0,0.0,0.0
+08111,"San Juan, Colorado",2017,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2017,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2017,1.238,0.0,2.0
+08117,"Summit, Colorado",2017,0.98,1.0,1.0
+08119,"Teller, Colorado",2017,0.394,0.0,1.0
+08121,"Washington, Colorado",2017,2.184,1.0,3.0
+08123,"Weld, Colorado",2017,1.276,1.0,3.0
+08125,"Yuma, Colorado",2017,1.286,0.0,2.0
+49001,"Beaver, Utah",2017,0.0,0.0,0.0
+49003,"Box Elder, Utah",2017,4.256,2.0,5.0
+49005,"Cache, Utah",2017,4.96,3.0,6.0
+49007,"Carbon, Utah",2017,0.0,0.0,0.0
+49009,"Daggett, Utah",2017,2.922,2.0,3.0
+49011,"Davis, Utah",2017,1.338,0.0,3.0
+49013,"Duchesne, Utah",2017,0.388,0.0,1.0
+49015,"Emery, Utah",2017,0.0,0.0,0.0
+49017,"Garfield, Utah",2017,0.0,0.0,0.0
+49019,"Grand, Utah",2017,0.0,0.0,0.0
+49021,"Iron, Utah",2017,0.0,0.0,0.0
+49023,"Juab, Utah",2017,0.09,0.0,1.0
+49025,"Kane, Utah",2017,0.0,0.0,0.0
+49027,"Millard, Utah",2017,0.0,0.0,0.0
+49029,"Morgan, Utah",2017,1.89,1.0,3.0
+49031,"Piute, Utah",2017,0.0,0.0,0.0
+49033,"Rich, Utah",2017,3.152,3.0,4.0
+49035,"Salt Lake, Utah",2017,0.148,0.0,1.0
+49037,"San Juan, Utah",2017,0.0,0.0,0.0
+49039,"Sanpete, Utah",2017,0.0,0.0,0.0
+49041,"Sevier, Utah",2017,0.0,0.0,0.0
+49043,"Summit, Utah",2017,0.86,0.0,1.0
+49045,"Tooele, Utah",2017,0.572,0.0,1.0
+49047,"Uintah, Utah",2017,0.684,0.0,2.0
+49049,"Utah, Utah",2017,2.284,1.0,3.0
+49051,"Wasatch, Utah",2017,1.602,1.0,2.0
+49053,"Washington, Utah",2017,0.0,0.0,0.0
+49055,"Wayne, Utah",2017,0.0,0.0,0.0
+49057,"Weber, Utah",2017,2.646,1.0,4.0
+08001,"Adams, Colorado",2018,0.912,0.0,1.0
+08003,"Alamosa, Colorado",2018,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2018,0.718,0.0,1.0
+08007,"Archuleta, Colorado",2018,0.0,0.0,0.0
+08009,"Baca, Colorado",2018,0.428,0.0,1.0
+08011,"Bent, Colorado",2018,0.19,0.0,1.0
+08013,"Boulder, Colorado",2018,0.872,0.0,1.0
+08014,"Broomfield, Colorado",2018,0.946,0.0,1.0
+08015,"Chaffee, Colorado",2018,0.014,0.0,0.0
+08017,"Cheyenne, Colorado",2018,0.19,0.0,1.0
+08019,"Clear Creek, Colorado",2018,0.028,0.0,0.0
+08021,"Conejos, Colorado",2018,0.0,0.0,0.0
+08023,"Costilla, Colorado",2018,0.0,0.0,0.0
+08025,"Crowley, Colorado",2018,0.0,0.0,0.0
+08027,"Custer, Colorado",2018,0.0,0.0,0.0
+08029,"Delta, Colorado",2018,0.0,0.0,0.0
+08031,"Denver, Colorado",2018,0.806,0.0,1.0
+08033,"Dolores, Colorado",2018,0.05,0.0,0.05
+08035,"Douglas, Colorado",2018,0.252,0.0,1.0
+08037,"Eagle, Colorado",2018,0.0,0.0,0.0
+08039,"Elbert, Colorado",2018,0.0,0.0,0.0
+08041,"El Paso, Colorado",2018,0.006,0.0,0.0
+08043,"Fremont, Colorado",2018,0.012,0.0,0.0
+08045,"Garfield, Colorado",2018,0.238,0.0,1.0
+08047,"Gilpin, Colorado",2018,0.294,0.0,1.0
+08049,"Grand, Colorado",2018,0.0,0.0,0.0
+08051,"Gunnison, Colorado",2018,0.014,0.0,0.0
+08053,"Hinsdale, Colorado",2018,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2018,0.0,0.0,0.0
+08057,"Jackson, Colorado",2018,0.008,0.0,0.0
+08059,"Jefferson, Colorado",2018,0.724,0.0,1.0
+08061,"Kiowa, Colorado",2018,0.19,0.0,1.0
+08063,"Kit Carson, Colorado",2018,0.19,0.0,1.0
+08065,"Lake, Colorado",2018,0.0,0.0,0.0
+08067,"La Plata, Colorado",2018,7.14,0.0,12.0
+08069,"Larimer, Colorado",2018,0.72,0.0,1.0
+08071,"Las Animas, Colorado",2018,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2018,0.19,0.0,1.0
+08075,"Logan, Colorado",2018,0.19,0.0,1.0
+08077,"Mesa, Colorado",2018,0.0,0.0,0.0
+08079,"Mineral, Colorado",2018,0.252,0.0,1.0
+08081,"Moffat, Colorado",2018,0.0,0.0,0.0
+08083,"Montezuma, Colorado",2018,0.022,0.0,0.0
+08085,"Montrose, Colorado",2018,0.0,0.0,0.0
+08087,"Morgan, Colorado",2018,0.19,0.0,1.0
+08089,"Otero, Colorado",2018,0.0,0.0,0.0
+08091,"Ouray, Colorado",2018,0.0,0.0,0.0
+08093,"Park, Colorado",2018,0.014,0.0,0.0
+08095,"Phillips, Colorado",2018,0.19,0.0,1.0
+08097,"Pitkin, Colorado",2018,0.0,0.0,0.0
+08099,"Prowers, Colorado",2018,0.19,0.0,1.0
+08101,"Pueblo, Colorado",2018,0.0,0.0,0.0
+08103,"Rio Blanco, Colorado",2018,0.0,0.0,0.0
+08105,"Rio Grande, Colorado",2018,0.238,0.0,1.0
+08107,"Routt, Colorado",2018,0.0,0.0,0.0
+08109,"Saguache, Colorado",2018,0.0,0.0,0.0
+08111,"San Juan, Colorado",2018,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2018,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2018,0.19,0.0,1.0
+08117,"Summit, Colorado",2018,0.0,0.0,0.0
+08119,"Teller, Colorado",2018,0.006,0.0,0.0
+08121,"Washington, Colorado",2018,0.19,0.0,1.0
+08123,"Weld, Colorado",2018,0.93,0.0,1.0
+08125,"Yuma, Colorado",2018,0.19,0.0,1.0
+49001,"Beaver, Utah",2018,0.0,0.0,0.0
+49003,"Box Elder, Utah",2018,0.042,0.0,0.0
+49005,"Cache, Utah",2018,0.622,0.0,1.0
+49007,"Carbon, Utah",2018,0.014,0.0,0.0
+49009,"Daggett, Utah",2018,0.008,0.0,0.0
+49011,"Davis, Utah",2018,0.026,0.0,0.0
+49013,"Duchesne, Utah",2018,0.244,0.0,1.0
+49015,"Emery, Utah",2018,0.05,0.0,0.05
+49017,"Garfield, Utah",2018,0.0,0.0,0.0
+49019,"Grand, Utah",2018,0.0,0.0,0.0
+49021,"Iron, Utah",2018,0.0,0.0,0.0
+49023,"Juab, Utah",2018,0.272,0.0,2.0
+49025,"Kane, Utah",2018,0.0,0.0,0.0
+49027,"Millard, Utah",2018,0.0,0.0,0.0
+49029,"Morgan, Utah",2018,0.054,0.0,1.0
+49031,"Piute, Utah",2018,0.0,0.0,0.0
+49033,"Rich, Utah",2018,0.0,0.0,0.0
+49035,"Salt Lake, Utah",2018,0.0,0.0,0.0
+49037,"San Juan, Utah",2018,0.05,0.0,0.05
+49039,"Sanpete, Utah",2018,0.05,0.0,0.05
+49041,"Sevier, Utah",2018,0.0,0.0,0.0
+49043,"Summit, Utah",2018,0.0,0.0,0.0
+49045,"Tooele, Utah",2018,0.768,0.0,2.0
+49047,"Uintah, Utah",2018,0.0,0.0,0.0
+49049,"Utah, Utah",2018,1.82,0.0,6.0
+49051,"Wasatch, Utah",2018,0.196,0.0,1.0
+49053,"Washington, Utah",2018,0.034,0.0,0.0
+49055,"Wayne, Utah",2018,0.024,0.0,0.0
+49057,"Weber, Utah",2018,0.312,0.0,1.0
+08001,"Adams, Colorado",2019,0.992,1.0,1.0
+08003,"Alamosa, Colorado",2019,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2019,0.992,1.0,1.0
+08007,"Archuleta, Colorado",2019,0.0,0.0,0.0
+08009,"Baca, Colorado",2019,0.0,0.0,0.0
+08011,"Bent, Colorado",2019,0.0,0.0,0.0
+08013,"Boulder, Colorado",2019,0.956,1.0,1.0
+08014,"Broomfield, Colorado",2019,0.988,1.0,1.0
+08015,"Chaffee, Colorado",2019,0.0,0.0,0.0
+08017,"Cheyenne, Colorado",2019,0.0,0.0,0.0
+08019,"Clear Creek, Colorado",2019,0.294,0.0,1.0
+08021,"Conejos, Colorado",2019,0.0,0.0,0.0
+08023,"Costilla, Colorado",2019,0.0,0.0,0.0
+08025,"Crowley, Colorado",2019,0.0,0.0,0.0
+08027,"Custer, Colorado",2019,0.0,0.0,0.0
+08029,"Delta, Colorado",2019,0.0,0.0,0.0
+08031,"Denver, Colorado",2019,0.992,1.0,1.0
+08033,"Dolores, Colorado",2019,0.0,0.0,0.0
+08035,"Douglas, Colorado",2019,0.984,1.0,1.0
+08037,"Eagle, Colorado",2019,0.0,0.0,0.0
+08039,"Elbert, Colorado",2019,0.0,0.0,0.0
+08041,"El Paso, Colorado",2019,0.0,0.0,0.0
+08043,"Fremont, Colorado",2019,0.0,0.0,0.0
+08045,"Garfield, Colorado",2019,0.0,0.0,0.0
+08047,"Gilpin, Colorado",2019,0.598,0.0,1.0
+08049,"Grand, Colorado",2019,0.0,0.0,0.0
+08051,"Gunnison, Colorado",2019,0.0,0.0,0.0
+08053,"Hinsdale, Colorado",2019,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2019,0.0,0.0,0.0
+08057,"Jackson, Colorado",2019,0.0,0.0,0.0
+08059,"Jefferson, Colorado",2019,0.992,1.0,1.0
+08061,"Kiowa, Colorado",2019,0.0,0.0,0.0
+08063,"Kit Carson, Colorado",2019,0.0,0.0,0.0
+08065,"Lake, Colorado",2019,0.0,0.0,0.0
+08067,"La Plata, Colorado",2019,0.0,0.0,0.0
+08069,"Larimer, Colorado",2019,0.304,0.0,1.0
+08071,"Las Animas, Colorado",2019,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2019,0.0,0.0,0.0
+08075,"Logan, Colorado",2019,0.0,0.0,0.0
+08077,"Mesa, Colorado",2019,0.0,0.0,0.0
+08079,"Mineral, Colorado",2019,0.0,0.0,0.0
+08081,"Moffat, Colorado",2019,0.0,0.0,0.0
+08083,"Montezuma, Colorado",2019,0.0,0.0,0.0
+08085,"Montrose, Colorado",2019,0.0,0.0,0.0
+08087,"Morgan, Colorado",2019,0.0,0.0,0.0
+08089,"Otero, Colorado",2019,0.0,0.0,0.0
+08091,"Ouray, Colorado",2019,0.0,0.0,0.0
+08093,"Park, Colorado",2019,0.0,0.0,0.0
+08095,"Phillips, Colorado",2019,0.0,0.0,0.0
+08097,"Pitkin, Colorado",2019,0.0,0.0,0.0
+08099,"Prowers, Colorado",2019,0.0,0.0,0.0
+08101,"Pueblo, Colorado",2019,0.0,0.0,0.0
+08103,"Rio Blanco, Colorado",2019,0.0,0.0,0.0
+08105,"Rio Grande, Colorado",2019,0.0,0.0,0.0
+08107,"Routt, Colorado",2019,0.0,0.0,0.0
+08109,"Saguache, Colorado",2019,0.0,0.0,0.0
+08111,"San Juan, Colorado",2019,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2019,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2019,0.0,0.0,0.0
+08117,"Summit, Colorado",2019,0.0,0.0,0.0
+08119,"Teller, Colorado",2019,0.0,0.0,0.0
+08121,"Washington, Colorado",2019,0.0,0.0,0.0
+08123,"Weld, Colorado",2019,0.462,0.0,2.0
+08125,"Yuma, Colorado",2019,0.0,0.0,0.0
+49001,"Beaver, Utah",2019,0.0,0.0,0.0
+49003,"Box Elder, Utah",2019,0.006,0.0,0.0
+49005,"Cache, Utah",2019,0.498,0.0,2.0
+49007,"Carbon, Utah",2019,0.0,0.0,0.0
+49009,"Daggett, Utah",2019,0.0,0.0,0.0
+49011,"Davis, Utah",2019,0.0,0.0,0.0
+49013,"Duchesne, Utah",2019,0.0,0.0,0.0
+49015,"Emery, Utah",2019,0.0,0.0,0.0
+49017,"Garfield, Utah",2019,0.0,0.0,0.0
+49019,"Grand, Utah",2019,0.0,0.0,0.0
+49021,"Iron, Utah",2019,0.0,0.0,0.0
+49023,"Juab, Utah",2019,0.0,0.0,0.0
+49025,"Kane, Utah",2019,0.0,0.0,0.0
+49027,"Millard, Utah",2019,0.0,0.0,0.0
+49029,"Morgan, Utah",2019,0.0,0.0,0.0
+49031,"Piute, Utah",2019,0.0,0.0,0.0
+49033,"Rich, Utah",2019,0.0,0.0,0.0
+49035,"Salt Lake, Utah",2019,0.072,0.0,1.0
+49037,"San Juan, Utah",2019,0.0,0.0,0.0
+49039,"Sanpete, Utah",2019,0.0,0.0,0.0
+49041,"Sevier, Utah",2019,0.0,0.0,0.0
+49043,"Summit, Utah",2019,0.0,0.0,0.0
+49045,"Tooele, Utah",2019,0.006,0.0,0.0
+49047,"Uintah, Utah",2019,0.0,0.0,0.0
+49049,"Utah, Utah",2019,0.002,0.0,0.0
+49051,"Wasatch, Utah",2019,0.0,0.0,0.0
+49053,"Washington, Utah",2019,0.0,0.0,0.0
+49055,"Wayne, Utah",2019,0.0,0.0,0.0
+49057,"Weber, Utah",2019,0.0,0.0,0.0
+08001,"Adams, Colorado",2020,0.532,0.0,3.0
+08003,"Alamosa, Colorado",2020,0.632,0.0,1.0
+08005,"Arapahoe, Colorado",2020,0.388,0.0,2.0
+08007,"Archuleta, Colorado",2020,0.0,0.0,0.0
+08009,"Baca, Colorado",2020,1.036,0.0,2.0
+08011,"Bent, Colorado",2020,1.036,0.0,2.0
+08013,"Boulder, Colorado",2020,3.146,0.0,7.0
+08014,"Broomfield, Colorado",2020,0.73,0.0,3.0
+08015,"Chaffee, Colorado",2020,0.632,0.0,1.0
+08017,"Cheyenne, Colorado",2020,1.036,0.0,2.0
+08019,"Clear Creek, Colorado",2020,0.112,0.0,1.0
+08021,"Conejos, Colorado",2020,0.0,0.0,0.0
+08023,"Costilla, Colorado",2020,0.632,0.0,1.0
+08025,"Crowley, Colorado",2020,1.02,0.0,2.0
+08027,"Custer, Colorado",2020,0.634,0.0,1.0
+08029,"Delta, Colorado",2020,0.192,0.0,1.0
+08031,"Denver, Colorado",2020,0.408,0.0,2.05
+08033,"Dolores, Colorado",2020,0.634,0.0,1.0
+08035,"Douglas, Colorado",2020,0.27,0.0,2.0
+08037,"Eagle, Colorado",2020,0.634,0.0,1.0
+08039,"Elbert, Colorado",2020,0.518,0.0,2.0
+08041,"El Paso, Colorado",2020,0.462,0.0,2.0
+08043,"Fremont, Colorado",2020,0.552,0.0,1.0
+08045,"Garfield, Colorado",2020,0.374,0.0,2.0
+08047,"Gilpin, Colorado",2020,0.23,0.0,1.0
+08049,"Grand, Colorado",2020,0.634,0.0,1.0
+08051,"Gunnison, Colorado",2020,0.584,0.0,1.0
+08053,"Hinsdale, Colorado",2020,0.632,0.0,1.0
+08055,"Huerfano, Colorado",2020,0.634,0.0,1.0
+08057,"Jackson, Colorado",2020,1.928,0.0,3.0
+08059,"Jefferson, Colorado",2020,0.326,0.0,2.0
+08061,"Kiowa, Colorado",2020,1.036,0.0,2.0
+08063,"Kit Carson, Colorado",2020,1.088,0.0,2.0
+08065,"Lake, Colorado",2020,0.632,0.0,1.0
+08067,"La Plata, Colorado",2020,0.0,0.0,0.0
+08069,"Larimer, Colorado",2020,7.01,1.95,10.0
+08071,"Las Animas, Colorado",2020,1.02,0.0,2.0
+08073,"Lincoln, Colorado",2020,1.1,0.0,3.0
+08075,"Logan, Colorado",2020,1.042,0.0,2.0
+08077,"Mesa, Colorado",2020,0.202,0.0,1.0
+08079,"Mineral, Colorado",2020,0.632,0.0,1.0
+08081,"Moffat, Colorado",2020,1.922,0.0,3.0
+08083,"Montezuma, Colorado",2020,0.002,0.0,0.0
+08085,"Montrose, Colorado",2020,0.35,0.0,1.0
+08087,"Morgan, Colorado",2020,1.158,0.0,3.0
+08089,"Otero, Colorado",2020,1.022,0.0,2.0
+08091,"Ouray, Colorado",2020,0.634,0.0,1.0
+08093,"Park, Colorado",2020,0.562,0.0,1.0
+08095,"Phillips, Colorado",2020,1.042,0.0,2.0
+08097,"Pitkin, Colorado",2020,0.624,0.0,1.0
+08099,"Prowers, Colorado",2020,1.036,0.0,2.0
+08101,"Pueblo, Colorado",2020,0.994,0.0,2.0
+08103,"Rio Blanco, Colorado",2020,1.908,0.0,3.0
+08105,"Rio Grande, Colorado",2020,0.632,0.0,1.0
+08107,"Routt, Colorado",2020,1.922,0.0,3.0
+08109,"Saguache, Colorado",2020,0.632,0.0,1.0
+08111,"San Juan, Colorado",2020,0.632,0.0,1.0
+08113,"San Miguel, Colorado",2020,0.634,0.0,1.0
+08115,"Sedgwick, Colorado",2020,1.042,0.0,2.0
+08117,"Summit, Colorado",2020,0.632,0.0,1.0
+08119,"Teller, Colorado",2020,0.278,0.0,1.0
+08121,"Washington, Colorado",2020,1.042,0.0,2.0
+08123,"Weld, Colorado",2020,3.72,2.0,7.0
+08125,"Yuma, Colorado",2020,1.042,0.0,2.0
+49001,"Beaver, Utah",2020,0.594,0.0,1.0
+49003,"Box Elder, Utah",2020,2.304,1.0,3.0
+49005,"Cache, Utah",2020,2.732,1.0,3.0
+49007,"Carbon, Utah",2020,0.636,0.0,1.0
+49009,"Daggett, Utah",2020,0.864,0.0,2.0
+49011,"Davis, Utah",2020,1.848,1.0,3.0
+49013,"Duchesne, Utah",2020,1.792,1.0,2.0
+49015,"Emery, Utah",2020,0.636,0.0,1.0
+49017,"Garfield, Utah",2020,0.634,0.0,1.0
+49019,"Grand, Utah",2020,0.636,0.0,1.0
+49021,"Iron, Utah",2020,0.232,0.0,1.0
+49023,"Juab, Utah",2020,0.28,0.0,1.0
+49025,"Kane, Utah",2020,0.634,0.0,1.0
+49027,"Millard, Utah",2020,0.636,0.0,1.0
+49029,"Morgan, Utah",2020,1.71,1.0,3.0
+49031,"Piute, Utah",2020,0.634,0.0,1.0
+49033,"Rich, Utah",2020,2.532,1.0,4.0
+49035,"Salt Lake, Utah",2020,1.39,1.0,2.0
+49037,"San Juan, Utah",2020,0.634,0.0,1.0
+49039,"Sanpete, Utah",2020,0.636,0.0,1.0
+49041,"Sevier, Utah",2020,0.636,0.0,1.0
+49043,"Summit, Utah",2020,2.156,1.0,3.0
+49045,"Tooele, Utah",2020,1.034,1.0,2.0
+49047,"Uintah, Utah",2020,0.634,0.0,2.0
+49049,"Utah, Utah",2020,0.958,0.0,2.0
+49051,"Wasatch, Utah",2020,0.224,0.0,1.0
+49053,"Washington, Utah",2020,0.002,0.0,0.0
+49055,"Wayne, Utah",2020,0.636,0.0,1.0
+49057,"Weber, Utah",2020,1.284,1.0,2.0
+08001,"Adams, Colorado",2021,2.068,1.0,3.0
+08003,"Alamosa, Colorado",2021,1.0,1.0,1.0
+08005,"Arapahoe, Colorado",2021,1.864,1.0,2.0
+08007,"Archuleta, Colorado",2021,1.0,1.0,1.0
+08009,"Baca, Colorado",2021,1.0,1.0,1.0
+08011,"Bent, Colorado",2021,1.0,1.0,1.0
+08013,"Boulder, Colorado",2021,2.592,0.0,5.0
+08014,"Broomfield, Colorado",2021,2.336,1.0,3.0
+08015,"Chaffee, Colorado",2021,1.0,1.0,1.0
+08017,"Cheyenne, Colorado",2021,1.028,1.0,1.0
+08019,"Clear Creek, Colorado",2021,0.984,1.0,1.0
+08021,"Conejos, Colorado",2021,1.0,1.0,1.0
+08023,"Costilla, Colorado",2021,1.0,1.0,1.0
+08025,"Crowley, Colorado",2021,1.0,1.0,1.0
+08027,"Custer, Colorado",2021,1.0,1.0,1.0
+08029,"Delta, Colorado",2021,1.664,1.0,2.0
+08031,"Denver, Colorado",2021,1.838,1.0,3.0
+08033,"Dolores, Colorado",2021,1.0,1.0,1.0
+08035,"Douglas, Colorado",2021,1.888,1.0,2.0
+08037,"Eagle, Colorado",2021,1.402,1.0,2.0
+08039,"Elbert, Colorado",2021,1.474,1.0,2.0
+08041,"El Paso, Colorado",2021,1.0,1.0,1.0
+08043,"Fremont, Colorado",2021,1.0,1.0,1.0
+08045,"Garfield, Colorado",2021,1.372,1.0,2.0
+08047,"Gilpin, Colorado",2021,0.962,1.0,1.0
+08049,"Grand, Colorado",2021,1.406,1.0,2.0
+08051,"Gunnison, Colorado",2021,1.0,1.0,1.0
+08053,"Hinsdale, Colorado",2021,1.0,1.0,1.0
+08055,"Huerfano, Colorado",2021,1.0,1.0,1.0
+08057,"Jackson, Colorado",2021,1.4,1.0,2.0
+08059,"Jefferson, Colorado",2021,1.862,1.0,3.0
+08061,"Kiowa, Colorado",2021,1.0,1.0,1.0
+08063,"Kit Carson, Colorado",2021,1.13,1.0,2.0
+08065,"Lake, Colorado",2021,1.0,1.0,1.0
+08067,"La Plata, Colorado",2021,1.414,1.0,2.0
+08069,"Larimer, Colorado",2021,2.372,1.0,4.0
+08071,"Las Animas, Colorado",2021,1.0,1.0,1.0
+08073,"Lincoln, Colorado",2021,1.0,1.0,1.0
+08075,"Logan, Colorado",2021,1.13,1.0,2.0
+08077,"Mesa, Colorado",2021,1.756,1.0,2.0
+08079,"Mineral, Colorado",2021,1.0,1.0,1.0
+08081,"Moffat, Colorado",2021,1.4,1.0,2.0
+08083,"Montezuma, Colorado",2021,1.0,1.0,1.0
+08085,"Montrose, Colorado",2021,1.0,1.0,1.0
+08087,"Morgan, Colorado",2021,1.13,1.0,2.0
+08089,"Otero, Colorado",2021,1.0,1.0,1.0
+08091,"Ouray, Colorado",2021,1.0,1.0,1.0
+08093,"Park, Colorado",2021,1.0,1.0,1.0
+08095,"Phillips, Colorado",2021,1.134,1.0,2.0
+08097,"Pitkin, Colorado",2021,1.628,1.0,2.0
+08099,"Prowers, Colorado",2021,1.0,1.0,1.0
+08101,"Pueblo, Colorado",2021,1.64,1.0,2.0
+08103,"Rio Blanco, Colorado",2021,1.154,1.0,2.0
+08105,"Rio Grande, Colorado",2021,1.0,1.0,1.0
+08107,"Routt, Colorado",2021,1.4,1.0,2.0
+08109,"Saguache, Colorado",2021,1.0,1.0,1.0
+08111,"San Juan, Colorado",2021,1.0,1.0,1.0
+08113,"San Miguel, Colorado",2021,1.0,1.0,1.0
+08115,"Sedgwick, Colorado",2021,1.134,1.0,2.0
+08117,"Summit, Colorado",2021,1.0,1.0,1.0
+08119,"Teller, Colorado",2021,1.0,1.0,1.0
+08121,"Washington, Colorado",2021,1.13,1.0,2.0
+08123,"Weld, Colorado",2021,2.546,1.0,4.0
+08125,"Yuma, Colorado",2021,1.13,1.0,2.0
+49001,"Beaver, Utah",2021,1.472,1.0,2.0
+49003,"Box Elder, Utah",2021,2.004,1.0,4.0
+49005,"Cache, Utah",2021,2.55,1.0,4.0
+49007,"Carbon, Utah",2021,5.666,1.0,8.0
+49009,"Daggett, Utah",2021,1.486,1.0,3.0
+49011,"Davis, Utah",2021,4.29,2.0,6.0
+49013,"Duchesne, Utah",2021,3.04,1.0,4.0
+49015,"Emery, Utah",2021,2.182,1.0,4.0
+49017,"Garfield, Utah",2021,1.0,1.0,1.0
+49019,"Grand, Utah",2021,1.332,1.0,2.0
+49021,"Iron, Utah",2021,1.042,1.0,1.0
+49023,"Juab, Utah",2021,1.42,1.0,3.0
+49025,"Kane, Utah",2021,1.0,1.0,1.0
+49027,"Millard, Utah",2021,1.538,1.0,3.0
+49029,"Morgan, Utah",2021,3.052,2.0,4.0
+49031,"Piute, Utah",2021,1.4,1.0,2.0
+49033,"Rich, Utah",2021,2.02,1.0,3.0
+49035,"Salt Lake, Utah",2021,4.898,4.0,6.0
+49037,"San Juan, Utah",2021,1.0,1.0,1.0
+49039,"Sanpete, Utah",2021,1.684,1.0,3.0
+49041,"Sevier, Utah",2021,1.462,1.0,2.0
+49043,"Summit, Utah",2021,2.978,2.0,4.0
+49045,"Tooele, Utah",2021,4.106,3.0,5.0
+49047,"Uintah, Utah",2021,3.302,1.0,4.0
+49049,"Utah, Utah",2021,3.22,2.0,4.0
+49051,"Wasatch, Utah",2021,2.29,2.0,3.0
+49053,"Washington, Utah",2021,1.7,1.0,2.0
+49055,"Wayne, Utah",2021,1.0,1.0,1.0
+49057,"Weber, Utah",2021,1.974,1.0,4.0
+08001,"Adams, Colorado",2022,0.0,0.0,0.0
+08003,"Alamosa, Colorado",2022,0.004,0.0,0.0
+08005,"Arapahoe, Colorado",2022,0.0,0.0,0.0
+08007,"Archuleta, Colorado",2022,0.0,0.0,0.0
+08009,"Baca, Colorado",2022,0.0,0.0,0.0
+08011,"Bent, Colorado",2022,0.0,0.0,0.0
+08013,"Boulder, Colorado",2022,0.0,0.0,0.0
+08014,"Broomfield, Colorado",2022,0.0,0.0,0.0
+08015,"Chaffee, Colorado",2022,0.0,0.0,0.0
+08017,"Cheyenne, Colorado",2022,0.0,0.0,0.0
+08019,"Clear Creek, Colorado",2022,0.0,0.0,0.0
+08021,"Conejos, Colorado",2022,0.0,0.0,0.0
+08023,"Costilla, Colorado",2022,0.0,0.0,0.0
+08025,"Crowley, Colorado",2022,0.0,0.0,0.0
+08027,"Custer, Colorado",2022,0.0,0.0,0.0
+08029,"Delta, Colorado",2022,0.0,0.0,0.0
+08031,"Denver, Colorado",2022,0.0,0.0,0.0
+08033,"Dolores, Colorado",2022,0.0,0.0,0.0
+08035,"Douglas, Colorado",2022,0.0,0.0,0.0
+08037,"Eagle, Colorado",2022,0.0,0.0,0.0
+08039,"Elbert, Colorado",2022,0.0,0.0,0.0
+08041,"El Paso, Colorado",2022,0.0,0.0,0.0
+08043,"Fremont, Colorado",2022,0.0,0.0,0.0
+08045,"Garfield, Colorado",2022,0.0,0.0,0.0
+08047,"Gilpin, Colorado",2022,0.0,0.0,0.0
+08049,"Grand, Colorado",2022,0.0,0.0,0.0
+08051,"Gunnison, Colorado",2022,0.0,0.0,0.0
+08053,"Hinsdale, Colorado",2022,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2022,0.0,0.0,0.0
+08057,"Jackson, Colorado",2022,0.0,0.0,0.0
+08059,"Jefferson, Colorado",2022,0.0,0.0,0.0
+08061,"Kiowa, Colorado",2022,0.0,0.0,0.0
+08063,"Kit Carson, Colorado",2022,0.0,0.0,0.0
+08065,"Lake, Colorado",2022,0.0,0.0,0.0
+08067,"La Plata, Colorado",2022,0.0,0.0,0.0
+08069,"Larimer, Colorado",2022,0.0,0.0,0.0
+08071,"Las Animas, Colorado",2022,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2022,0.0,0.0,0.0
+08075,"Logan, Colorado",2022,0.0,0.0,0.0
+08077,"Mesa, Colorado",2022,0.0,0.0,0.0
+08079,"Mineral, Colorado",2022,0.0,0.0,0.0
+08081,"Moffat, Colorado",2022,0.0,0.0,0.0
+08083,"Montezuma, Colorado",2022,0.0,0.0,0.0
+08085,"Montrose, Colorado",2022,0.0,0.0,0.0
+08087,"Morgan, Colorado",2022,0.0,0.0,0.0
+08089,"Otero, Colorado",2022,0.0,0.0,0.0
+08091,"Ouray, Colorado",2022,0.0,0.0,0.0
+08093,"Park, Colorado",2022,0.0,0.0,0.0
+08095,"Phillips, Colorado",2022,0.0,0.0,0.0
+08097,"Pitkin, Colorado",2022,0.0,0.0,0.0
+08099,"Prowers, Colorado",2022,0.0,0.0,0.0
+08101,"Pueblo, Colorado",2022,0.0,0.0,0.0
+08103,"Rio Blanco, Colorado",2022,0.0,0.0,0.0
+08105,"Rio Grande, Colorado",2022,0.0,0.0,0.0
+08107,"Routt, Colorado",2022,0.0,0.0,0.0
+08109,"Saguache, Colorado",2022,0.0,0.0,0.0
+08111,"San Juan, Colorado",2022,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2022,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2022,0.194,0.0,1.0
+08117,"Summit, Colorado",2022,0.0,0.0,0.0
+08119,"Teller, Colorado",2022,0.0,0.0,0.0
+08121,"Washington, Colorado",2022,0.0,0.0,0.0
+08123,"Weld, Colorado",2022,0.0,0.0,0.0
+08125,"Yuma, Colorado",2022,0.0,0.0,0.0
+49001,"Beaver, Utah",2022,0.0,0.0,0.0
+49003,"Box Elder, Utah",2022,0.632,0.0,1.0
+49005,"Cache, Utah",2022,0.632,0.0,1.0
+49007,"Carbon, Utah",2022,0.0,0.0,0.0
+49009,"Daggett, Utah",2022,0.0,0.0,0.0
+49011,"Davis, Utah",2022,0.058,0.0,1.0
+49013,"Duchesne, Utah",2022,0.0,0.0,0.0
+49015,"Emery, Utah",2022,0.0,0.0,0.0
+49017,"Garfield, Utah",2022,0.0,0.0,0.0
+49019,"Grand, Utah",2022,0.0,0.0,0.0
+49021,"Iron, Utah",2022,0.0,0.0,0.0
+49023,"Juab, Utah",2022,0.0,0.0,0.0
+49025,"Kane, Utah",2022,0.0,0.0,0.0
+49027,"Millard, Utah",2022,0.0,0.0,0.0
+49029,"Morgan, Utah",2022,0.008,0.0,0.0
+49031,"Piute, Utah",2022,0.0,0.0,0.0
+49033,"Rich, Utah",2022,0.02,0.0,0.0
+49035,"Salt Lake, Utah",2022,0.002,0.0,0.0
+49037,"San Juan, Utah",2022,0.0,0.0,0.0
+49039,"Sanpete, Utah",2022,0.0,0.0,0.0
+49041,"Sevier, Utah",2022,0.0,0.0,0.0
+49043,"Summit, Utah",2022,0.0,0.0,0.0
+49045,"Tooele, Utah",2022,0.0,0.0,0.0
+49047,"Uintah, Utah",2022,0.0,0.0,0.0
+49049,"Utah, Utah",2022,0.0,0.0,0.0
+49051,"Wasatch, Utah",2022,0.0,0.0,0.0
+49053,"Washington, Utah",2022,0.0,0.0,0.0
+49055,"Wayne, Utah",2022,0.0,0.0,0.0
+49057,"Weber, Utah",2022,0.0,0.0,0.0
+08001,"Adams, Colorado",2023,2.0,2.0,2.0
+08003,"Alamosa, Colorado",2023,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2023,2.0,2.0,2.0
+08007,"Archuleta, Colorado",2023,0.284,0.0,1.0
+08009,"Baca, Colorado",2023,0.244,0.0,1.0
+08011,"Bent, Colorado",2023,0.002,0.0,0.0
+08013,"Boulder, Colorado",2023,1.998,2.0,2.0
+08014,"Broomfield, Colorado",2023,2.0,2.0,2.0
+08015,"Chaffee, Colorado",2023,0.002,0.0,0.0
+08017,"Cheyenne, Colorado",2023,0.002,0.0,0.0
+08019,"Clear Creek, Colorado",2023,1.86,1.0,2.0
+08021,"Conejos, Colorado",2023,0.0,0.0,0.0
+08023,"Costilla, Colorado",2023,0.0,0.0,0.0
+08025,"Crowley, Colorado",2023,0.002,0.0,0.0
+08027,"Custer, Colorado",2023,0.002,0.0,0.0
+08029,"Delta, Colorado",2023,0.002,0.0,0.0
+08031,"Denver, Colorado",2023,2.0,2.0,2.0
+08033,"Dolores, Colorado",2023,0.0,0.0,0.0
+08035,"Douglas, Colorado",2023,2.0,2.0,2.0
+08037,"Eagle, Colorado",2023,0.002,0.0,0.0
+08039,"Elbert, Colorado",2023,0.92,0.0,1.0
+08041,"El Paso, Colorado",2023,1.174,0.0,2.0
+08043,"Fremont, Colorado",2023,0.002,0.0,0.0
+08045,"Garfield, Colorado",2023,0.002,0.0,0.0
+08047,"Gilpin, Colorado",2023,1.966,2.0,2.0
+08049,"Grand, Colorado",2023,0.002,0.0,0.0
+08051,"Gunnison, Colorado",2023,0.002,0.0,0.0
+08053,"Hinsdale, Colorado",2023,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2023,0.0,0.0,0.0
+08057,"Jackson, Colorado",2023,0.002,0.0,0.0
+08059,"Jefferson, Colorado",2023,2.0,2.0,2.0
+08061,"Kiowa, Colorado",2023,0.002,0.0,0.0
+08063,"Kit Carson, Colorado",2023,0.002,0.0,0.0
+08065,"Lake, Colorado",2023,0.002,0.0,0.0
+08067,"La Plata, Colorado",2023,1.278,0.0,3.0
+08069,"Larimer, Colorado",2023,1.376,0.0,2.0
+08071,"Las Animas, Colorado",2023,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2023,0.002,0.0,0.0
+08075,"Logan, Colorado",2023,0.002,0.0,0.0
+08077,"Mesa, Colorado",2023,0.002,0.0,0.0
+08079,"Mineral, Colorado",2023,0.0,0.0,0.0
+08081,"Moffat, Colorado",2023,0.002,0.0,0.0
+08083,"Montezuma, Colorado",2023,0.0,0.0,0.0
+08085,"Montrose, Colorado",2023,0.0,0.0,0.0
+08087,"Morgan, Colorado",2023,0.002,0.0,0.0
+08089,"Otero, Colorado",2023,0.002,0.0,0.0
+08091,"Ouray, Colorado",2023,0.0,0.0,0.0
+08093,"Park, Colorado",2023,0.25,0.0,1.0
+08095,"Phillips, Colorado",2023,0.002,0.0,0.0
+08097,"Pitkin, Colorado",2023,0.002,0.0,0.0
+08099,"Prowers, Colorado",2023,0.002,0.0,0.0
+08101,"Pueblo, Colorado",2023,0.002,0.0,0.0
+08103,"Rio Blanco, Colorado",2023,0.002,0.0,0.0
+08105,"Rio Grande, Colorado",2023,0.0,0.0,0.0
+08107,"Routt, Colorado",2023,0.002,0.0,0.0
+08109,"Saguache, Colorado",2023,0.0,0.0,0.0
+08111,"San Juan, Colorado",2023,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2023,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2023,0.002,0.0,0.0
+08117,"Summit, Colorado",2023,0.002,0.0,0.0
+08119,"Teller, Colorado",2023,1.174,0.0,2.0
+08121,"Washington, Colorado",2023,0.002,0.0,0.0
+08123,"Weld, Colorado",2023,1.706,0.0,2.0
+08125,"Yuma, Colorado",2023,0.002,0.0,0.0
+49001,"Beaver, Utah",2023,0.0,0.0,0.0
+49003,"Box Elder, Utah",2023,1.938,0.0,4.0
+49005,"Cache, Utah",2023,2.748,0.0,5.0
+49007,"Carbon, Utah",2023,0.002,0.0,0.0
+49009,"Daggett, Utah",2023,0.002,0.0,0.0
+49011,"Davis, Utah",2023,1.804,1.0,2.0
+49013,"Duchesne, Utah",2023,0.0,0.0,0.0
+49015,"Emery, Utah",2023,0.002,0.0,0.0
+49017,"Garfield, Utah",2023,0.0,0.0,0.0
+49019,"Grand, Utah",2023,0.0,0.0,0.0
+49021,"Iron, Utah",2023,0.0,0.0,0.0
+49023,"Juab, Utah",2023,0.0,0.0,0.0
+49025,"Kane, Utah",2023,0.0,0.0,0.0
+49027,"Millard, Utah",2023,0.0,0.0,0.0
+49029,"Morgan, Utah",2023,1.37,0.0,2.0
+49031,"Piute, Utah",2023,0.0,0.0,0.0
+49033,"Rich, Utah",2023,0.1,0.0,1.0
+49035,"Salt Lake, Utah",2023,1.302,0.0,2.0
+49037,"San Juan, Utah",2023,0.0,0.0,0.0
+49039,"Sanpete, Utah",2023,0.002,0.0,0.0
+49041,"Sevier, Utah",2023,0.0,0.0,0.0
+49043,"Summit, Utah",2023,0.64,0.0,2.0
+49045,"Tooele, Utah",2023,0.034,0.0,0.0
+49047,"Uintah, Utah",2023,0.0,0.0,0.0
+49049,"Utah, Utah",2023,0.002,0.0,0.0
+49051,"Wasatch, Utah",2023,0.004,0.0,0.0
+49053,"Washington, Utah",2023,0.0,0.0,0.0
+49055,"Wayne, Utah",2023,0.0,0.0,0.0
+49057,"Weber, Utah",2023,1.258,0.0,2.0
+08001,"Adams, Colorado",2024,0.0,0.0,0.0
+08003,"Alamosa, Colorado",2024,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2024,0.0,0.0,0.0
+08007,"Archuleta, Colorado",2024,0.628,0.0,1.0
+08009,"Baca, Colorado",2024,0.0,0.0,0.0
+08011,"Bent, Colorado",2024,0.0,0.0,0.0
+08013,"Boulder, Colorado",2024,0.002,0.0,0.0
+08014,"Broomfield, Colorado",2024,0.0,0.0,0.0
+08015,"Chaffee, Colorado",2024,0.0,0.0,0.0
+08017,"Cheyenne, Colorado",2024,0.0,0.0,0.0
+08019,"Clear Creek, Colorado",2024,0.0,0.0,0.0
+08021,"Conejos, Colorado",2024,0.0,0.0,0.0
+08023,"Costilla, Colorado",2024,0.0,0.0,0.0
+08025,"Crowley, Colorado",2024,0.0,0.0,0.0
+08027,"Custer, Colorado",2024,0.0,0.0,0.0
+08029,"Delta, Colorado",2024,0.0,0.0,0.0
+08031,"Denver, Colorado",2024,0.0,0.0,0.0
+08033,"Dolores, Colorado",2024,0.0,0.0,0.0
+08035,"Douglas, Colorado",2024,0.0,0.0,0.0
+08037,"Eagle, Colorado",2024,0.0,0.0,0.0
+08039,"Elbert, Colorado",2024,0.0,0.0,0.0
+08041,"El Paso, Colorado",2024,0.0,0.0,0.0
+08043,"Fremont, Colorado",2024,0.0,0.0,0.0
+08045,"Garfield, Colorado",2024,0.0,0.0,0.0
+08047,"Gilpin, Colorado",2024,0.0,0.0,0.0
+08049,"Grand, Colorado",2024,0.0,0.0,0.0
+08051,"Gunnison, Colorado",2024,0.0,0.0,0.0
+08053,"Hinsdale, Colorado",2024,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2024,0.0,0.0,0.0
+08057,"Jackson, Colorado",2024,0.0,0.0,0.0
+08059,"Jefferson, Colorado",2024,0.0,0.0,0.0
+08061,"Kiowa, Colorado",2024,0.0,0.0,0.0
+08063,"Kit Carson, Colorado",2024,0.0,0.0,0.0
+08065,"Lake, Colorado",2024,0.0,0.0,0.0
+08067,"La Plata, Colorado",2024,0.604,0.0,1.0
+08069,"Larimer, Colorado",2024,0.0,0.0,0.0
+08071,"Las Animas, Colorado",2024,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2024,0.0,0.0,0.0
+08075,"Logan, Colorado",2024,0.0,0.0,0.0
+08077,"Mesa, Colorado",2024,0.006,0.0,0.0
+08079,"Mineral, Colorado",2024,0.0,0.0,0.0
+08081,"Moffat, Colorado",2024,0.016,0.0,0.0
+08083,"Montezuma, Colorado",2024,0.0,0.0,0.0
+08085,"Montrose, Colorado",2024,0.0,0.0,0.0
+08087,"Morgan, Colorado",2024,0.0,0.0,0.0
+08089,"Otero, Colorado",2024,0.0,0.0,0.0
+08091,"Ouray, Colorado",2024,0.0,0.0,0.0
+08093,"Park, Colorado",2024,0.0,0.0,0.0
+08095,"Phillips, Colorado",2024,0.002,0.0,0.0
+08097,"Pitkin, Colorado",2024,0.0,0.0,0.0
+08099,"Prowers, Colorado",2024,0.0,0.0,0.0
+08101,"Pueblo, Colorado",2024,0.0,0.0,0.0
+08103,"Rio Blanco, Colorado",2024,0.22,0.0,1.0
+08105,"Rio Grande, Colorado",2024,0.0,0.0,0.0
+08107,"Routt, Colorado",2024,0.01,0.0,0.0
+08109,"Saguache, Colorado",2024,0.0,0.0,0.0
+08111,"San Juan, Colorado",2024,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2024,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2024,0.002,0.0,0.0
+08117,"Summit, Colorado",2024,0.0,0.0,0.0
+08119,"Teller, Colorado",2024,0.0,0.0,0.0
+08121,"Washington, Colorado",2024,0.0,0.0,0.0
+08123,"Weld, Colorado",2024,0.0,0.0,0.0
+08125,"Yuma, Colorado",2024,0.0,0.0,0.0
+49001,"Beaver, Utah",2024,0.0,0.0,0.0
+49003,"Box Elder, Utah",2024,0.0,0.0,0.0
+49005,"Cache, Utah",2024,0.0,0.0,0.0
+49007,"Carbon, Utah",2024,0.0,0.0,0.0
+49009,"Daggett, Utah",2024,0.0,0.0,0.0
+49011,"Davis, Utah",2024,0.0,0.0,0.0
+49013,"Duchesne, Utah",2024,0.632,0.0,1.0
+49015,"Emery, Utah",2024,0.0,0.0,0.0
+49017,"Garfield, Utah",2024,0.0,0.0,0.0
+49019,"Grand, Utah",2024,0.0,0.0,0.0
+49021,"Iron, Utah",2024,0.0,0.0,0.0
+49023,"Juab, Utah",2024,0.0,0.0,0.0
+49025,"Kane, Utah",2024,0.0,0.0,0.0
+49027,"Millard, Utah",2024,0.0,0.0,0.0
+49029,"Morgan, Utah",2024,0.0,0.0,0.0
+49031,"Piute, Utah",2024,0.0,0.0,0.0
+49033,"Rich, Utah",2024,0.0,0.0,0.0
+49035,"Salt Lake, Utah",2024,0.002,0.0,0.0
+49037,"San Juan, Utah",2024,0.0,0.0,0.0
+49039,"Sanpete, Utah",2024,0.0,0.0,0.0
+49041,"Sevier, Utah",2024,0.0,0.0,0.0
+49043,"Summit, Utah",2024,0.0,0.0,0.0
+49045,"Tooele, Utah",2024,0.092,0.0,1.0
+49047,"Uintah, Utah",2024,0.236,0.0,1.0
+49049,"Utah, Utah",2024,0.0,0.0,0.0
+49051,"Wasatch, Utah",2024,0.0,0.0,0.0
+49053,"Washington, Utah",2024,0.0,0.0,0.0
+49055,"Wayne, Utah",2024,0.0,0.0,0.0
+49057,"Weber, Utah",2024,0.0,0.0,0.0
+08001,"Adams, Colorado",2025,0.0,0.0,0.0
+08003,"Alamosa, Colorado",2025,0.0,0.0,0.0
+08005,"Arapahoe, Colorado",2025,0.0,0.0,0.0
+08007,"Archuleta, Colorado",2025,0.0,0.0,0.0
+08009,"Baca, Colorado",2025,0.0,0.0,0.0
+08011,"Bent, Colorado",2025,0.01,0.0,0.0
+08013,"Boulder, Colorado",2025,0.0,0.0,0.0
+08014,"Broomfield, Colorado",2025,0.0,0.0,0.0
+08015,"Chaffee, Colorado",2025,0.0,0.0,0.0
+08017,"Cheyenne, Colorado",2025,0.0,0.0,0.0
+08019,"Clear Creek, Colorado",2025,0.0,0.0,0.0
+08021,"Conejos, Colorado",2025,0.0,0.0,0.0
+08023,"Costilla, Colorado",2025,0.0,0.0,0.0
+08025,"Crowley, Colorado",2025,0.0,0.0,0.0
+08027,"Custer, Colorado",2025,0.0,0.0,0.0
+08029,"Delta, Colorado",2025,0.0,0.0,0.0
+08031,"Denver, Colorado",2025,0.0,0.0,0.0
+08033,"Dolores, Colorado",2025,0.0,0.0,0.0
+08035,"Douglas, Colorado",2025,0.0,0.0,0.0
+08037,"Eagle, Colorado",2025,0.006,0.0,0.0
+08039,"Elbert, Colorado",2025,0.0,0.0,0.0
+08041,"El Paso, Colorado",2025,0.0,0.0,0.0
+08043,"Fremont, Colorado",2025,0.0,0.0,0.0
+08045,"Garfield, Colorado",2025,0.0,0.0,0.0
+08047,"Gilpin, Colorado",2025,0.0,0.0,0.0
+08049,"Grand, Colorado",2025,0.0,0.0,0.0
+08051,"Gunnison, Colorado",2025,0.0,0.0,0.0
+08053,"Hinsdale, Colorado",2025,0.0,0.0,0.0
+08055,"Huerfano, Colorado",2025,0.0,0.0,0.0
+08057,"Jackson, Colorado",2025,0.0,0.0,0.0
+08059,"Jefferson, Colorado",2025,0.0,0.0,0.0
+08061,"Kiowa, Colorado",2025,0.15,0.0,1.0
+08063,"Kit Carson, Colorado",2025,0.0,0.0,0.0
+08065,"Lake, Colorado",2025,0.028,0.0,0.0
+08067,"La Plata, Colorado",2025,0.0,0.0,0.0
+08069,"Larimer, Colorado",2025,0.0,0.0,0.0
+08071,"Las Animas, Colorado",2025,0.0,0.0,0.0
+08073,"Lincoln, Colorado",2025,0.0,0.0,0.0
+08075,"Logan, Colorado",2025,0.0,0.0,0.0
+08077,"Mesa, Colorado",2025,0.0,0.0,0.0
+08079,"Mineral, Colorado",2025,0.0,0.0,0.0
+08081,"Moffat, Colorado",2025,0.0,0.0,0.0
+08083,"Montezuma, Colorado",2025,0.0,0.0,0.0
+08085,"Montrose, Colorado",2025,0.0,0.0,0.0
+08087,"Morgan, Colorado",2025,0.0,0.0,0.0
+08089,"Otero, Colorado",2025,0.0,0.0,0.0
+08091,"Ouray, Colorado",2025,0.0,0.0,0.0
+08093,"Park, Colorado",2025,0.0,0.0,0.0
+08095,"Phillips, Colorado",2025,0.0,0.0,0.0
+08097,"Pitkin, Colorado",2025,0.65,0.0,1.0
+08099,"Prowers, Colorado",2025,0.596,0.0,1.0
+08101,"Pueblo, Colorado",2025,0.0,0.0,0.0
+08103,"Rio Blanco, Colorado",2025,0.0,0.0,0.0
+08105,"Rio Grande, Colorado",2025,0.0,0.0,0.0
+08107,"Routt, Colorado",2025,0.0,0.0,0.0
+08109,"Saguache, Colorado",2025,0.0,0.0,0.0
+08111,"San Juan, Colorado",2025,0.0,0.0,0.0
+08113,"San Miguel, Colorado",2025,0.0,0.0,0.0
+08115,"Sedgwick, Colorado",2025,0.0,0.0,0.0
+08117,"Summit, Colorado",2025,0.0,0.0,0.0
+08119,"Teller, Colorado",2025,0.0,0.0,0.0
+08121,"Washington, Colorado",2025,0.0,0.0,0.0
+08123,"Weld, Colorado",2025,0.028,0.0,0.0
+08125,"Yuma, Colorado",2025,0.0,0.0,0.0
+49001,"Beaver, Utah",2025,0.0,0.0,0.0
+49003,"Box Elder, Utah",2025,0.0,0.0,0.0
+49005,"Cache, Utah",2025,0.0,0.0,0.0
+49007,"Carbon, Utah",2025,0.0,0.0,0.0
+49009,"Daggett, Utah",2025,0.0,0.0,0.0
+49011,"Davis, Utah",2025,0.0,0.0,0.0
+49013,"Duchesne, Utah",2025,0.0,0.0,0.0
+49015,"Emery, Utah",2025,0.0,0.0,0.0
+49017,"Garfield, Utah",2025,0.0,0.0,0.0
+49019,"Grand, Utah",2025,0.0,0.0,0.0
+49021,"Iron, Utah",2025,0.0,0.0,0.0
+49023,"Juab, Utah",2025,0.0,0.0,0.0
+49025,"Kane, Utah",2025,0.0,0.0,0.0
+49027,"Millard, Utah",2025,0.0,0.0,0.0
+49029,"Morgan, Utah",2025,0.0,0.0,0.0
+49031,"Piute, Utah",2025,0.0,0.0,0.0
+49033,"Rich, Utah",2025,0.0,0.0,0.0
+49035,"Salt Lake, Utah",2025,0.0,0.0,0.0
+49037,"San Juan, Utah",2025,0.0,0.0,0.0
+49039,"Sanpete, Utah",2025,0.0,0.0,0.0
+49041,"Sevier, Utah",2025,0.0,0.0,0.0
+49043,"Summit, Utah",2025,0.0,0.0,0.0
+49045,"Tooele, Utah",2025,0.0,0.0,0.0
+49047,"Uintah, Utah",2025,0.0,0.0,0.0
+49049,"Utah, Utah",2025,0.0,0.0,0.0
+49051,"Wasatch, Utah",2025,0.0,0.0,0.0
+49053,"Washington, Utah",2025,0.0,0.0,0.0
+49055,"Wayne, Utah",2025,0.0,0.0,0.0
+49057,"Weber, Utah",2025,0.0,0.0,0.0
